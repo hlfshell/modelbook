@@ -1,0 +1,4 @@
+id: ollama
+name: "Ollama"
+api_url: "http://localhost:11434/api"
+api_style: ollama

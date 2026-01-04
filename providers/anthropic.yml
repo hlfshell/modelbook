@@ -1,0 +1,5 @@
+id: anthropic
+name: "Anthropic"
+api_url: "https://api.anthropic.com/v1"
+api_style: anthropic
+pricing_url: "https://claude.com/pricing"

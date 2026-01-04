@@ -1,0 +1,7 @@
+id: groq
+name: "Groq"
+api_url: "https://api.groq.com/openai/v1"
+api_style: openai
+pricing_url: "https://groq.com/pricing"
+
+

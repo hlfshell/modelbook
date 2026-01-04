@@ -1,0 +1,5 @@
+id: deepseek
+name: "DeepSeek"
+api_url: "https://api.deepseek.com/v1"
+api_style: openai
+pricing_url: "https://api-docs.deepseek.com/quick_start/pricing"

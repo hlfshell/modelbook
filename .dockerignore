@@ -1,0 +1,47 @@
+# Ignore build artifacts
+model-cards-server
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Ignore test files
+*_test.go
+coverage.out
+*.test
+
+# Ignore documentation (not needed in container)
+README.md
+TESTING.md
+LICENSE
+
+# Ignore git
+.git
+.gitignore
+
+# Ignore IDE files
+.vscode
+.idea
+*.swp
+*.swo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore Docker files
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# Ignore CI/CD files
+.github
+.gitlab-ci.yml
+
+# Ignore temporary files
+tmp/
+temp/
+*.tmp
+
+# Ignore justfile
+justfile

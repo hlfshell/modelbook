@@ -1,0 +1,7 @@
+id: replicate
+name: "Replicate"
+api_url: "https://api.replicate.com/v1"
+api_style: custom
+pricing_url: "https://replicate.com/pricing"
+
+
