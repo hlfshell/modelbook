@@ -1,0 +1,18 @@
+id: eleutherai:llemma_7b
+name: 'EleutherAI: Llemma 7b'
+creator: eleutherai
+type: llm
+status: active
+max_input_tokens: 4096
+max_output_tokens: 4096
+description: Llemma 7B is a language model for mathematics. It was initialized with Code Llama 7B weights, and trained on the Proof-Pile-2 for 200B tokens. Llemma models are particularly strong at chain-of-thought mathematical reasoning and using computational tools for mathematics, such as Python and formal theorem provers.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: eleutherai/llemma_7b
+    costs:
+      currency: USD
+      input: 8e-07
+      output: 1.2e-06

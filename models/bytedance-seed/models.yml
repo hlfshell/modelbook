@@ -1,0 +1,39 @@
+id: bytedance-seed:seed-1.6
+name: 'ByteDance Seed: Seed 1.6'
+creator: bytedance-seed
+type: llm
+status: active
+max_input_tokens: 262144
+max_output_tokens: 32768
+description: Seed 1.6 is a general-purpose model released by the ByteDance Seed team. It incorporates multimodal capabilities and adaptive deep thinking with a 256K context window.
+structured_tool_calls: true
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: bytedance-seed/seed-1.6
+    costs:
+      currency: USD
+      input: 2.5e-07
+      output: 2e-06
+---
+id: bytedance-seed:seed-1.6-flash
+name: 'ByteDance Seed: Seed 1.6 Flash'
+creator: bytedance-seed
+type: llm
+status: active
+max_input_tokens: 262144
+max_output_tokens: 16384
+description: Seed 1.6 Flash is an ultra-fast multimodal deep thinking model by ByteDance Seed, supporting both text and visual understanding. It features a 256k context window and can generate outputs of up to 16k tokens.
+structured_tool_calls: true
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: bytedance-seed/seed-1.6-flash
+    costs:
+      currency: USD
+      input: 7.5e-08
+      output: 3e-07

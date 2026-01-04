@@ -1,0 +1,18 @@
+id: ibm-granite:granite-4.0-h-micro
+name: 'IBM: Granite 4.0 Micro'
+creator: ibm-granite
+type: llm
+status: active
+max_input_tokens: 131000
+max_output_tokens: 0
+description: 'Granite-4.0-H-Micro is a 3B parameter from the Granite 4 family of models. These models are the latest in a series of models released by IBM. They are fine-tuned for long context tool calling. '
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: ibm-granite/granite-4.0-h-micro
+    costs:
+      currency: USD
+      input: 1.7e-08
+      output: 1.1e-07

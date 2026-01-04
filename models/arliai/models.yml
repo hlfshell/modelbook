@@ -1,0 +1,21 @@
+id: arliai:qwq-32b-arliai-rpr-v1
+name: 'ArliAI: QwQ 32B RpR v1'
+creator: arliai
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 32768
+description: |-
+  QwQ-32B-ArliAI-RpR-v1 is a 32B parameter model fine-tuned from Qwen/QwQ-32B using a curated creative writing and roleplay dataset originally developed for the RPMax series. It is designed to maintain coherence and reasoning across long multi-turn conversations by introducing explicit reasoning steps per dialogue turn, generated and refined using the base model itself.
+
+  The model was trained using RS-QLORA+ on 8K sequence lengths and supports up to 128K context windows (with practical performance around 32K). It is optimized for creative roleplay and dialogue generation, with an emphasis on minimizing cross-context repetition while preserving stylistic diversity.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: arliai/qwq-32b-arliai-rpr-v1
+    costs:
+      currency: USD
+      input: 3e-08
+      output: 1.1e-07

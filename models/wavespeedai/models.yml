@@ -1,0 +1,43 @@
+id: wavespeedai:wan-2.1-i2v-480p
+name: WAN 2.1 i2v 480p
+creator: WaveSpeed AI
+type: video
+status: active
+max_input_tokens: 0
+max_output_tokens: 0
+description: |-
+  WAN 2.1 i2v 480p is a model that converts an input image into a 480p video clip. Pricing is per second of output video.
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - video
+providers:
+  - provider_id: replicate
+    provider_model_id: wavespeedai/wan-2.1-i2v-480p
+    costs:
+      currency: USD
+      input: 0
+      output: 0.09
+---
+id: wavespeedai:wan-2.1-i2v-720p
+name: WAN 2.1 i2v 720p
+creator: WaveSpeed AI
+type: video
+status: active
+max_input_tokens: 0
+max_output_tokens: 0
+description: |-
+  WAN 2.1 i2v 720p converts an input image into a 720p video clip. Pricing is per second of output video.
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - video
+providers:
+  - provider_id: replicate
+    provider_model_id: wavespeedai/wan-2.1-i2v-720p
+    costs:
+      currency: USD
+      input: 0
+      output: 0.25
+
+

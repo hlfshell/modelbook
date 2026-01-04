@@ -1,0 +1,19 @@
+id: thudm:glm-4.1v-9b-thinking
+name: 'THUDM: GLM 4.1V 9B Thinking'
+creator: thudm
+type: llm
+status: active
+max_input_tokens: 65536
+max_output_tokens: 8000
+description: 'GLM-4.1V-9B-Thinking is a 9B parameter vision-language model developed by THUDM, based on the GLM-4-9B foundation. It introduces a reasoning-centric "thinking paradigm" enhanced with reinforcement learning to improve multimodal reasoning, long-context understanding (up to 64K tokens), and complex problem solving. It achieves state-of-the-art performance among models in its class, outperforming even larger models like Qwen-2.5-VL-72B on a majority of benchmark tasks. '
+structured_tool_calls: false
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: thudm/glm-4.1v-9b-thinking
+    costs:
+      currency: USD
+      input: 3.5e-08
+      output: 1.38e-07

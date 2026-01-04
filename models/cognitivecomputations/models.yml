@@ -1,0 +1,18 @@
+id: cognitivecomputations:dolphin-mistral-24b-venice-edition:free
+name: 'Venice: Uncensored (free)'
+creator: cognitivecomputations
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 0
+description: Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving user control over alignment, system prompts, and behavior. Intended for advanced and unrestricted use cases, Venice Uncensored emphasizes steerability and transparent behavior, removing default safety and alignment layers typically found in mainstream assistant models.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: cognitivecomputations/dolphin-mistral-24b-venice-edition:free
+    costs:
+      currency: USD
+      input: 0
+      output: 0

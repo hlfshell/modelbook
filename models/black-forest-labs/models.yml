@@ -1,0 +1,112 @@
+id: black-forest-labs:flux-1.1-pro
+name: Flux 1.1 Pro
+creator: Black Forest Labs
+type: image
+status: active
+max_input_tokens: 0
+max_output_tokens: 0
+description: |-
+  Flux 1.1 Pro is a text-to-image model by Black Forest Labs that uses rectified flow techniques to generate high-quality images from prompts.
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - image
+providers:
+  - provider_id: replicate
+    provider_model_id: black-forest-labs/flux-1.1-pro
+    costs:
+      currency: USD
+      input: 0
+      output: 0.04
+---
+id: black-forest-labs:flux-1.1-pro-ultra
+name: Flux 1.1 Pro Ultra
+creator: Black Forest Labs
+type: image
+status: active
+max_input_tokens: 0
+max_output_tokens: 0
+description: |-
+  Flux 1.1 Pro Ultra is a high-resolution variant of Flux 1.1 Pro that can generate images up to 4 megapixels.
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - image
+providers:
+  - provider_id: replicate
+    provider_model_id: black-forest-labs/flux-1.1-pro-ultra
+    costs:
+      currency: USD
+      input: 0
+      output: 0.06
+---
+id: black-forest-labs:flux-dev
+name: Flux Dev
+creator: Black Forest Labs
+type: image
+status: active
+max_input_tokens: 0
+max_output_tokens: 0
+description: |-
+  Flux Dev is an experimental version of the Flux model that uses a 12B parameter rectified flow transformer to generate images from text.
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - image
+providers:
+  - provider_id: replicate
+    provider_model_id: black-forest-labs/flux-dev
+    costs:
+      currency: USD
+      input: 0
+      output: 0.025
+  - provider_id: fal.ai
+    provider_model_id: fal-ai/flux-dev
+    costs:
+      currency: USD
+      input: 0
+      output: 0.025
+---
+id: black-forest-labs:flux-schnell
+name: Flux Schnell
+creator: Black Forest Labs
+type: image
+status: active
+max_input_tokens: 0
+max_output_tokens: 0
+description: |-
+  Flux Schnell is a fast variant of the Flux model designed for lower latency image generation.
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - image
+providers:
+  - provider_id: replicate
+    provider_model_id: black-forest-labs/flux-schnell
+    costs:
+      currency: USD
+      input: 0
+      output: 0.003
+---
+id: black-forest-labs:flux-2-pro
+name: Flux 2 Pro
+creator: Black Forest Labs
+type: image
+status: active
+max_input_tokens: 0
+max_output_tokens: 0
+description: |-
+  Flux 2 Pro is an improved version of the Flux model that produces high-resolution images and is billed per megapixel.
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - image
+providers:
+  - provider_id: fal.ai
+    provider_model_id: fal-ai/flux-2-pro
+    costs:
+      currency: USD
+      input: 0
+      output: 0.03
+
+

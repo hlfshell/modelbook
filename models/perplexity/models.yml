@@ -1,0 +1,125 @@
+id: perplexity:sonar
+name: 'Perplexity: Sonar'
+creator: perplexity
+type: llm
+status: active
+max_input_tokens: 127072
+max_output_tokens: 0
+description: Sonar is lightweight, affordable, fast, and simple to use — now featuring citations and the ability to customize sources. It is designed for companies seeking to integrate lightweight question-and-answer features optimized for speed.
+structured_tool_calls: false
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: perplexity/sonar
+    costs:
+      currency: USD
+      input: 1e-06
+      output: 1e-06
+---
+id: perplexity:sonar-deep-research
+name: 'Perplexity: Sonar Deep Research'
+creator: perplexity
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 0
+description: "Sonar Deep Research is a research-focused model designed for multi-step retrieval, synthesis, and reasoning across complex topics. It autonomously searches, reads, and evaluates sources, refining its approach as it gathers information. This enables comprehensive report generation across domains like finance, technology, health, and current events.\n\nNotes on Pricing ([Source](https://docs.perplexity.ai/guides/pricing#detailed-pricing-breakdown-for-sonar-deep-research)) \n- Input tokens comprise of Prompt tokens (user prompt) + Citation tokens (these are processed tokens from running searches)\n- Deep Research runs multiple searches to conduct exhaustive research. Searches are priced at $5/1000 searches. A request that does 30 searches will cost $0.15 in this step.\n- Reasoning is a distinct step in Deep Research since it does extensive automated reasoning through all the material it gathers during its research phase. Reasoning tokens here are a bit different than the CoTs in the answer - these are tokens that we use to reason through the research material prior to generating the outputs via the CoTs. Reasoning tokens are priced at $3/1M tokens"
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - reasoning
+providers:
+  - provider_id: openrouter
+    provider_model_id: perplexity/sonar-deep-research
+    costs:
+      currency: USD
+      input: 2e-06
+      output: 8e-06
+      reasoning: 3e-06
+---
+id: perplexity:sonar-pro
+name: 'Perplexity: Sonar Pro'
+creator: perplexity
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 8000
+description: "Note: Sonar Pro pricing includes Perplexity search pricing. See [details here](https://docs.perplexity.ai/guides/pricing#detailed-pricing-breakdown-for-sonar-reasoning-pro-and-sonar-pro)\n\nFor enterprises seeking more advanced capabilities, the Sonar Pro API can handle in-depth, multi-step queries with added extensibility, like double the number of citations per search as Sonar on average. Plus, with a larger context window, it can handle longer and more nuanced searches and follow-up questions. "
+structured_tool_calls: false
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: perplexity/sonar-pro
+    costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+---
+id: perplexity:sonar-pro-search
+name: 'Perplexity: Sonar Pro Search'
+creator: perplexity
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 8000
+description: |-
+  Exclusively available on the OpenRouter API, Sonar Pro's new Pro Search mode is Perplexity's most advanced agentic search system. It is designed for deeper reasoning and analysis. Pricing is based on tokens plus $18 per thousand requests. This model powers the Pro Search mode on the Perplexity platform.
+
+  Sonar Pro Search adds autonomous, multi-step reasoning to Sonar Pro. So, instead of just one query + synthesis, it plans and executes entire research workflows using tools.
+structured_tool_calls: false
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: perplexity/sonar-pro-search
+    costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+---
+id: perplexity:sonar-reasoning
+name: 'Perplexity: Sonar Reasoning'
+creator: perplexity
+type: llm
+status: active
+max_input_tokens: 127000
+max_output_tokens: 0
+description: "Sonar Reasoning is a reasoning model provided by Perplexity based on [DeepSeek R1](/deepseek/deepseek-r1).\n\nIt allows developers to utilize long chain of thought with built-in web search. Sonar Reasoning is uncensored and hosted in US datacenters. "
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: perplexity/sonar-reasoning
+    costs:
+      currency: USD
+      input: 1e-06
+      output: 5e-06
+---
+id: perplexity:sonar-reasoning-pro
+name: 'Perplexity: Sonar Reasoning Pro'
+creator: perplexity
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 0
+description: |-
+  Note: Sonar Pro pricing includes Perplexity search pricing. See [details here](https://docs.perplexity.ai/guides/pricing#detailed-pricing-breakdown-for-sonar-reasoning-pro-and-sonar-pro)
+
+  Sonar Reasoning Pro is a premier reasoning model powered by DeepSeek R1 with Chain of Thought (CoT). Designed for advanced use cases, it supports in-depth, multi-step queries with a larger context window and can surface more citations per search, enabling more comprehensive and extensible responses.
+structured_tool_calls: false
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: perplexity/sonar-reasoning-pro
+    costs:
+      currency: USD
+      input: 2e-06
+      output: 8e-06

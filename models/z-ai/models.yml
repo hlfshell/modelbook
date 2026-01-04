@@ -1,0 +1,191 @@
+id: z-ai:glm-4-32b
+name: 'Z.AI: GLM 4 32B '
+creator: z-ai
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 0
+description: |-
+  GLM 4 32B is a cost-effective foundation language model.
+
+  It can efficiently perform complex tasks and has significantly enhanced capabilities in tool use, online search, and code-related intelligent tasks.
+
+  It is made by the same lab behind the thudm models.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: z-ai/glm-4-32b
+    costs:
+      currency: USD
+      input: 1e-07
+      output: 1e-07
+---
+id: z-ai:glm-4.5
+name: 'Z.AI: GLM 4.5'
+creator: z-ai
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 65536
+description: GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly enhanced capabilities in reasoning, code generation, and agent alignment. It supports a hybrid inference mode with two options, a "thinking mode" designed for complex reasoning and tool use, and a "non-thinking mode" optimized for instant responses. Users can control the reasoning behaviour with the `reasoning` `enabled` boolean. [Learn more in our docs](https://openrouter.ai/docs/use-cases/reasoning-tokens#enable-reasoning-with-default-config)
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: z-ai/glm-4.5
+    costs:
+      currency: USD
+      input: 3.5e-07
+      output: 1.55e-06
+---
+id: z-ai:glm-4.5-air
+name: 'Z.AI: GLM 4.5 Air'
+creator: z-ai
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 98304
+description: GLM-4.5-Air is the lightweight variant of our latest flagship model family, also purpose-built for agent-centric applications. Like GLM-4.5, it adopts the Mixture-of-Experts (MoE) architecture but with a more compact parameter size. GLM-4.5-Air also supports hybrid inference modes, offering a "thinking mode" for advanced reasoning and tool use, and a "non-thinking mode" for real-time interaction. Users can control the reasoning behaviour with the `reasoning` `enabled` boolean. [Learn more in our docs](https://openrouter.ai/docs/use-cases/reasoning-tokens#enable-reasoning-with-default-config)
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: z-ai/glm-4.5-air
+    costs:
+      currency: USD
+      input: 1.3e-07
+      output: 8.5e-07
+---
+id: z-ai:glm-4.5-air:free
+name: 'Z.AI: GLM 4.5 Air (free)'
+creator: z-ai
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 131072
+description: GLM-4.5-Air is the lightweight variant of our latest flagship model family, also purpose-built for agent-centric applications. Like GLM-4.5, it adopts the Mixture-of-Experts (MoE) architecture but with a more compact parameter size. GLM-4.5-Air also supports hybrid inference modes, offering a "thinking mode" for advanced reasoning and tool use, and a "non-thinking mode" for real-time interaction. Users can control the reasoning behaviour with the `reasoning` `enabled` boolean. [Learn more in our docs](https://openrouter.ai/docs/use-cases/reasoning-tokens#enable-reasoning-with-default-config)
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: z-ai/glm-4.5-air:free
+    costs:
+      currency: USD
+      input: 0
+      output: 0
+---
+id: z-ai:glm-4.5v
+name: 'Z.AI: GLM 4.5V'
+creator: z-ai
+type: llm
+status: active
+max_input_tokens: 65536
+max_output_tokens: 16384
+description: 'GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding, image Q&A, OCR, and document parsing, with strong gains in front-end web coding, grounding, and spatial reasoning. It offers a hybrid inference mode: a "thinking mode" for deep reasoning and a "non-thinking mode" for fast responses. Reasoning behavior can be toggled via the `reasoning` `enabled` boolean. [Learn more in our docs](https://openrouter.ai/docs/use-cases/reasoning-tokens#enable-reasoning-with-default-config)'
+structured_tool_calls: true
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: z-ai/glm-4.5v
+    costs:
+      currency: USD
+      input: 6e-07
+      output: 1.8e-06
+---
+id: z-ai:glm-4.6
+name: 'Z.AI: GLM 4.6'
+creator: z-ai
+type: llm
+status: active
+max_input_tokens: 202752
+max_output_tokens: 65536
+description: |-
+  Compared with GLM-4.5, this generation brings several key improvements:
+
+  Longer context window: The context window has been expanded from 128K to 200K tokens, enabling the model to handle more complex agentic tasks.
+  Superior coding performance: The model achieves higher scores on code benchmarks and demonstrates better real-world performance in applications such as Claude Code、Cline、Roo Code and Kilo Code, including improvements in generating visually polished front-end pages.
+  Advanced reasoning: GLM-4.6 shows a clear improvement in reasoning performance and supports tool use during inference, leading to stronger overall capability.
+  More capable agents: GLM-4.6 exhibits stronger performance in tool using and search-based agents, and integrates more effectively within agent frameworks.
+  Refined writing: Better aligns with human preferences in style and readability, and performs more naturally in role-playing scenarios.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: z-ai/glm-4.6
+    costs:
+      currency: USD
+      input: 3.5e-07
+      output: 1.5e-06
+---
+id: z-ai:glm-4.6:exacto
+name: 'Z.AI: GLM 4.6 (exacto)'
+creator: z-ai
+type: llm
+status: active
+max_input_tokens: 204800
+max_output_tokens: 131072
+description: |-
+  Compared with GLM-4.5, this generation brings several key improvements:
+
+  Longer context window: The context window has been expanded from 128K to 200K tokens, enabling the model to handle more complex agentic tasks.
+  Superior coding performance: The model achieves higher scores on code benchmarks and demonstrates better real-world performance in applications such as Claude Code、Cline、Roo Code and Kilo Code, including improvements in generating visually polished front-end pages.
+  Advanced reasoning: GLM-4.6 shows a clear improvement in reasoning performance and supports tool use during inference, leading to stronger overall capability.
+  More capable agents: GLM-4.6 exhibits stronger performance in tool using and search-based agents, and integrates more effectively within agent frameworks.
+  Refined writing: Better aligns with human preferences in style and readability, and performs more naturally in role-playing scenarios.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: z-ai/glm-4.6:exacto
+    costs:
+      currency: USD
+      input: 4.4e-07
+      output: 1.76e-06
+---
+id: z-ai:glm-4.6v
+name: 'Z.AI: GLM 4.6V'
+creator: z-ai
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 24000
+description: GLM-4.6V is a large multimodal model designed for high-fidelity visual understanding and long-context reasoning across images, documents, and mixed media. It supports up to 128K tokens, processes complex page layouts and charts directly as visual inputs, and integrates native multimodal function calling to connect perception with downstream tool execution. The model also enables interleaved image-text generation and UI reconstruction workflows, including screenshot-to-HTML synthesis and iterative visual editing.
+structured_tool_calls: true
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: z-ai/glm-4.6v
+    costs:
+      currency: USD
+      input: 3e-07
+      output: 9e-07
+---
+id: z-ai:glm-4.7
+name: 'Z.AI: GLM 4.7'
+creator: z-ai
+type: llm
+status: active
+max_input_tokens: 202752
+max_output_tokens: 65535
+description: 'GLM-4.7 is Z.AI’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while delivering more natural conversational experiences and superior front-end aesthetics.'
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: z-ai/glm-4.7
+    costs:
+      currency: USD
+      input: 4e-07
+      output: 1.5e-06

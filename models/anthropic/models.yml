@@ -1,0 +1,385 @@
+id: anthropic:claude-3-haiku
+name: 'Anthropic: Claude 3 Haiku'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 4096
+description: |-
+  Claude 3 Haiku is Anthropic's fastest and most compact model for
+  near-instant responsiveness. Quick and accurate targeted performance.
+
+  See the launch announcement and benchmark results [here](https://www.anthropic.com/news/claude-3-haiku)
+
+  #multimodal
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-3-haiku
+    costs:
+      currency: USD
+      input: 2.5e-07
+      output: 1.25e-06
+  - costs:
+      currency: USD
+      input: 2.5e-07
+      output: 1.25e-06
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-3-haiku
+tags:
+  - vision
+versions:
+  - id: anthropic:claude-3-haiku-20240307
+    date: "2024-03-07"
+    status: active
+---
+id: anthropic:claude-3-opus
+name: 'Anthropic: Claude 3 Opus'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 4096
+description: |-
+  Claude 3 Opus is Anthropic's most powerful model for highly complex tasks. It boasts top-level performance, intelligence, fluency, and understanding.
+
+  See the launch announcement and benchmark results [here](https://www.anthropic.com/news/claude-3-family)
+
+  #multimodal
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-3-opus
+    costs:
+      currency: USD
+      input: 1.5e-05
+      output: 7.5e-05
+  - costs:
+      currency: USD
+      input: 1.5e-05
+      output: 7.5e-05
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-3-opus
+tags:
+  - vision
+versions:
+  - id: anthropic:claude-3-opus-20240229
+    date: "2024-02-29"
+    status: active
+---
+id: anthropic:claude-3-sonnet-20240229
+name: Claude 3 Sonnet
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 4096
+description: Claude 3 Sonnet balances performance and cost with strong vision capabilities.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+    provider_id: anthropic
+    provider_model_id: claude-3-sonnet-20240229
+tags:
+  - vision
+---
+id: anthropic:claude-3.5-haiku
+name: 'Anthropic: Claude 3.5 Haiku'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 8192
+description: |-
+  Claude 3.5 Haiku features offers enhanced capabilities in speed, coding accuracy, and tool use. Engineered to excel in real-time applications, it delivers quick response times that are essential for dynamic tasks such as chat interactions and immediate coding suggestions.
+
+  This makes it highly suitable for environments that demand both speed and precision, such as software development, customer service bots, and data management systems.
+
+  This model is currently pointing to [Claude 3.5 Haiku (2024-10-22)](/anthropic/claude-3-5-haiku-20241022).
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-3.5-haiku
+    costs:
+      currency: USD
+      input: 8e-07
+      output: 4e-06
+  - costs:
+      currency: USD
+      input: 8e-07
+      output: 4e-06
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-3.5-haiku
+tags:
+  - vision
+versions:
+  - id: anthropic:claude-3.5-haiku-20241022
+    date: "2024-10-22"
+    status: active
+---
+id: anthropic:claude-3.5-sonnet
+name: 'Anthropic: Claude 3.5 Sonnet'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 8192
+description: |-
+  New Claude 3.5 Sonnet delivers better-than-Opus capabilities, faster-than-Sonnet speeds, at the same Sonnet prices. Sonnet is particularly good at:
+
+  - Coding: Scores ~49% on SWE-Bench Verified, higher than the last best score, and without any fancy prompt scaffolding
+  - Data science: Augments human data science expertise; navigates unstructured data while using multiple tools for insights
+  - Visual processing: excelling at interpreting charts, graphs, and images, accurately transcribing text to derive insights beyond just the text alone
+  - Agentic tasks: exceptional tool use, making it great at agentic tasks (i.e. complex, multi-step problem solving tasks that require engaging with other systems)
+
+  #multimodal
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-3.5-sonnet
+    costs:
+      currency: USD
+      input: 6e-06
+      output: 3e-05
+  - costs:
+      currency: USD
+      input: 6e-06
+      output: 3e-05
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-3.5-sonnet
+tags:
+  - vision
+---
+id: anthropic:claude-3.7-sonnet
+name: 'Anthropic: Claude 3.7 Sonnet'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 64000
+description: "Claude 3.7 Sonnet is an advanced large language model with improved reasoning, coding, and problem-solving capabilities. It introduces a hybrid reasoning approach, allowing users to choose between rapid responses and extended, step-by-step processing for complex tasks. The model demonstrates notable improvements in coding, particularly in front-end development and full-stack updates, and excels in agentic workflows, where it can autonomously navigate multi-step processes. \n\nClaude 3.7 Sonnet maintains performance parity with its predecessor in standard mode while offering an extended reasoning mode for enhanced accuracy in math, coding, and instruction-following tasks.\n\nRead more at the [blog post here](https://www.anthropic.com/news/claude-3-7-sonnet)"
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-3.7-sonnet
+    costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+  - costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-3.7-sonnet
+  - costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+    provider_id: replicate
+    provider_model_id: anthropic/claude-3.7-sonnet
+tags:
+  - vision
+---
+id: anthropic:claude-3.7-sonnet:thinking
+name: 'Anthropic: Claude 3.7 Sonnet (thinking)'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 64000
+description: "Claude 3.7 Sonnet is an advanced large language model with improved reasoning, coding, and problem-solving capabilities. It introduces a hybrid reasoning approach, allowing users to choose between rapid responses and extended, step-by-step processing for complex tasks. The model demonstrates notable improvements in coding, particularly in front-end development and full-stack updates, and excels in agentic workflows, where it can autonomously navigate multi-step processes. \n\nClaude 3.7 Sonnet maintains performance parity with its predecessor in standard mode while offering an extended reasoning mode for enhanced accuracy in math, coding, and instruction-following tasks.\n\nRead more at the [blog post here](https://www.anthropic.com/news/claude-3-7-sonnet)"
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-3.7-sonnet:thinking
+    costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+  - costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-3.7-sonnet:thinking
+tags:
+  - vision
+---
+id: anthropic:claude-haiku-4.5
+name: 'Anthropic: Claude Haiku 4.5'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 64000
+description: |-
+  Claude Haiku 4.5 is Anthropic’s fastest and most efficient model, delivering near-frontier intelligence at a fraction of the cost and latency of larger Claude models. Matching Claude Sonnet 4’s performance across reasoning, coding, and computer-use tasks, Haiku 4.5 brings frontier-level capability to real-time and high-volume applications.
+
+  It introduces extended thinking to the Haiku line; enabling controllable reasoning depth, summarized or interleaved thought output, and tool-assisted workflows with full support for coding, bash, web search, and computer-use tools. Scoring >73% on SWE-bench Verified, Haiku 4.5 ranks among the world’s best coding models while maintaining exceptional responsiveness for sub-agents, parallelized execution, and scaled deployment.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-haiku-4.5
+    costs:
+      currency: USD
+      input: 1e-06
+      output: 5e-06
+  - costs:
+      currency: USD
+      input: 1e-06
+      output: 5e-06
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-haiku-4.5
+tags:
+  - vision
+---
+id: anthropic:claude-opus-4
+name: 'Anthropic: Claude Opus 4'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 32000
+description: "Claude Opus 4 is benchmarked as the world’s best coding model, at time of release, bringing sustained performance on complex, long-running tasks and agent workflows. It sets new benchmarks in software engineering, achieving leading results on SWE-bench (72.5%) and Terminal-bench (43.2%). Opus 4 supports extended, agentic workflows, handling thousands of task steps continuously for hours without degradation. \n\nRead more at the [blog post here](https://www.anthropic.com/news/claude-4)"
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-opus-4
+    costs:
+      currency: USD
+      input: 1.5e-05
+      output: 7.5e-05
+  - costs:
+      currency: USD
+      input: 1.5e-05
+      output: 7.5e-05
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-opus-4
+tags:
+  - vision
+---
+id: anthropic:claude-opus-4.1
+name: 'Anthropic: Claude Opus 4.1'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 0
+description: Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks. It achieves 74.5% on SWE-bench Verified and shows notable gains in multi-file code refactoring, debugging precision, and detail-oriented reasoning. The model supports extended thinking up to 64K tokens and is optimized for tasks involving research, data analysis, and tool-assisted reasoning.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-opus-4.1
+    costs:
+      currency: USD
+      input: 1.5e-05
+      output: 7.5e-05
+  - costs:
+      currency: USD
+      input: 1.5e-05
+      output: 7.5e-05
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-opus-4.1
+tags:
+  - vision
+---
+id: anthropic:claude-opus-4.5
+name: 'Anthropic: Claude Opus 4.5'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 32000
+description: |-
+  Claude Opus 4.5 is Anthropic’s frontier reasoning model optimized for complex software engineering, agentic workflows, and long-horizon computer use. It offers strong multimodal capabilities, competitive performance across real-world coding and reasoning benchmarks, and improved robustness to prompt injection. The model is designed to operate efficiently across varied effort levels, enabling developers to trade off speed, depth, and token usage depending on task requirements. It comes with a new parameter to control token efficiency, which can be accessed using the OpenRouter Verbosity parameter with low, medium, or high.
+
+  Opus 4.5 supports advanced tool use, extended context management, and coordinated multi-agent setups, making it well-suited for autonomous research, debugging, multi-step planning, and spreadsheet/browser manipulation. It delivers substantial gains in structured reasoning, execution reliability, and alignment compared to prior Opus generations, while reducing token overhead and improving performance on long-running tasks.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-opus-4.5
+    costs:
+      currency: USD
+      input: 5e-06
+      output: 2.5e-05
+  - costs:
+      currency: USD
+      input: 5e-06
+      output: 2.5e-05
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-opus-4.5
+tags:
+  - vision
+---
+id: anthropic:claude-sonnet-4
+name: 'Anthropic: Claude Sonnet 4'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 1000000
+max_output_tokens: 64000
+description: |-
+  Claude Sonnet 4 significantly enhances the capabilities of its predecessor, Sonnet 3.7, excelling in both coding and reasoning tasks with improved precision and controllability. Achieving state-of-the-art performance on SWE-bench (72.7%), Sonnet 4 balances capability and computational efficiency, making it suitable for a broad range of applications from routine coding tasks to complex software development projects. Key enhancements include improved autonomous codebase navigation, reduced error rates in agent-driven workflows, and increased reliability in following intricate instructions. Sonnet 4 is optimized for practical everyday use, providing advanced reasoning capabilities while maintaining efficiency and responsiveness in diverse internal and external scenarios.
+
+  Read more at the [blog post here](https://www.anthropic.com/news/claude-4)
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-sonnet-4
+    costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+  - costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-sonnet-4
+tags:
+  - vision
+---
+id: anthropic:claude-sonnet-4.5
+name: 'Anthropic: Claude Sonnet 4.5'
+creator: Anthropic
+type: llm
+status: active
+max_input_tokens: 1000000
+max_output_tokens: 64000
+description: |-
+  Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflows. It delivers state-of-the-art performance on coding benchmarks such as SWE-bench Verified, with improvements across system design, code security, and specification adherence. The model is designed for extended autonomous operation, maintaining task continuity across sessions and providing fact-based progress tracking.
+
+  Sonnet 4.5 also introduces stronger agentic capabilities, including improved tool orchestration, speculative parallel execution, and more efficient context and memory management. With enhanced context tracking and awareness of token usage across tool calls, it is particularly well-suited for multi-context and long-running workflows. Use cases span software engineering, cybersecurity, financial analysis, research agents, and other domains requiring sustained reasoning and tool use.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: anthropic
+    provider_model_id: claude-sonnet-4.5
+    costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+  - costs:
+      currency: USD
+      input: 3e-06
+      output: 1.5e-05
+    provider_id: openrouter
+    provider_model_id: anthropic/claude-sonnet-4.5
+tags:
+  - vision

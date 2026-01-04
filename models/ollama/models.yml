@@ -1,0 +1,19 @@
+id: ollama:llama2
+name: Llama 2
+creator: Meta
+type: llm
+status: active
+max_input_tokens: 4096
+max_output_tokens: 2048
+description: Llama 2 is Meta's open-source language model, available via Ollama.
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - coding
+providers:
+  - provider_id: ollama
+    provider_model_id: llama2
+    costs:
+      currency: USD
+      input: 0
+      output: 0

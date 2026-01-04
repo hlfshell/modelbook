@@ -1,0 +1,18 @@
+id: gryphe:mythomax-l2-13b
+name: MythoMax 13B
+creator: gryphe
+type: llm
+status: active
+max_input_tokens: 4096
+max_output_tokens: 0
+description: 'One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge'
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: gryphe/mythomax-l2-13b
+    costs:
+      currency: USD
+      input: 6e-08
+      output: 6e-08

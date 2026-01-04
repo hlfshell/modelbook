@@ -1,0 +1,28 @@
+id: recraft-ai:recraft-v3
+name: Recraft V3
+creator: Recraft AI
+type: image
+status: active
+max_input_tokens: 0
+max_output_tokens: 0
+description: |-
+  Recraft V3 is a professional AI design model capable of generating high-quality images and vector art from text prompts.
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - image
+providers:
+  - provider_id: replicate
+    provider_model_id: recraft-ai/recraft-v3
+    costs:
+      currency: USD
+      input: 0
+      output: 0.04
+  - provider_id: fal.ai
+    provider_model_id: fal-ai/recraft-v3
+    costs:
+      currency: USD
+      input: 0
+      output: 0.04
+
+

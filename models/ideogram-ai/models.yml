@@ -1,0 +1,22 @@
+id: ideogram-ai:ideogram-v3-quality
+name: Ideogram V3 Quality
+creator: Ideogram AI
+type: image
+status: active
+max_input_tokens: 0
+max_output_tokens: 0
+description: |-
+  Ideogram V3 Quality is a high-quality text-to-image model capable of generating detailed images with strong typography.
+structured_tool_calls: false
+supports_image_input: false
+tags:
+  - image
+providers:
+  - provider_id: replicate
+    provider_model_id: ideogram-ai/ideogram-v3-quality
+    costs:
+      currency: USD
+      input: 0
+      output: 0.09
+
+

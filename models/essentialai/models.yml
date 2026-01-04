@@ -1,0 +1,18 @@
+id: essentialai:rnj-1-instruct
+name: 'EssentialAI: Rnj 1 Instruct'
+creator: essentialai
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 0
+description: 'Rnj-1 is an 8B-parameter, dense, open-weight model family developed by Essential AI and trained from scratch with a focus on programming, math, and scientific reasoning. The model demonstrates strong performance across multiple programming languages, tool-use workflows, and agentic execution environments (e.g., mini-SWE-agent). '
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: essentialai/rnj-1-instruct
+    costs:
+      currency: USD
+      input: 1.5e-07
+      output: 1.5e-07

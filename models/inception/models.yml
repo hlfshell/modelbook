@@ -1,0 +1,37 @@
+id: inception:mercury
+name: 'Inception: Mercury'
+creator: inception
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: "Mercury is the first diffusion large language model (dLLM). Applying a breakthrough discrete diffusion approach, the model runs 5-10x faster than even speed optimized models like GPT-4.1 Nano and Claude 3.5 Haiku while matching their performance. Mercury's speed enables developers to provide responsive user experiences, including with voice agents, search interfaces, and chatbots. Read more in the [blog post]\n(https://www.inceptionlabs.ai/blog/introducing-mercury) here. "
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: inception/mercury
+    costs:
+      currency: USD
+      input: 2.5e-07
+      output: 1e-06
+---
+id: inception:mercury-coder
+name: 'Inception: Mercury Coder'
+creator: inception
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: Mercury Coder is the first diffusion large language model (dLLM). Applying a breakthrough discrete diffusion approach, the model runs 5-10x faster than even speed optimized models like Claude 3.5 Haiku and GPT-4o Mini while matching their performance. Mercury Coder's speed means that developers can stay in the flow while coding, enjoying rapid chat-based iteration and responsive code completion suggestions. On Copilot Arena, Mercury Coder ranks 1st in speed and ties for 2nd in quality. Read more in the [blog post here](https://www.inceptionlabs.ai/blog/introducing-mercury).
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: inception/mercury-coder
+    costs:
+      currency: USD
+      input: 2.5e-07
+      output: 1e-06

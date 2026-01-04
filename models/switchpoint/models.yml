@@ -1,0 +1,18 @@
+id: switchpoint:router
+name: Switchpoint Router
+creator: switchpoint
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 0
+description: "Switchpoint AI's router instantly analyzes your request and directs it to the optimal AI from an ever-evolving library. \n\nAs the world of LLMs advances, our router gets smarter, ensuring you always benefit from the industry's newest models without changing your workflow.\n\nThis model is configured for a simple, flat rate per response here on OpenRouter. It's powered by the full routing engine from [Switchpoint AI](https://www.switchpoint.dev)."
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: switchpoint/router
+    costs:
+      currency: USD
+      input: 8.5e-07
+      output: 3.4e-06

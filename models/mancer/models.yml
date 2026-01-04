@@ -1,0 +1,18 @@
+id: mancer:weaver
+name: 'Mancer: Weaver (alpha)'
+creator: mancer
+type: llm
+status: active
+max_input_tokens: 8000
+max_output_tokens: 2000
+description: An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: mancer/weaver
+    costs:
+      currency: USD
+      input: 7.5e-07
+      output: 1e-06

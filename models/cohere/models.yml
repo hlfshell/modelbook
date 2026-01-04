@@ -1,0 +1,81 @@
+id: cohere:command-a
+name: 'Cohere: Command A'
+creator: cohere
+type: llm
+status: active
+max_input_tokens: 256000
+max_output_tokens: 8192
+description: |-
+  Command A is an open-weights 111B parameter model with a 256k context window focused on delivering great performance across agentic, multilingual, and coding use cases.
+  Compared to other leading proprietary and open-weights models Command A delivers maximum performance with minimum hardware costs, excelling on business-critical agentic and multilingual tasks.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: cohere/command-a
+    costs:
+      currency: USD
+      input: 2.5e-06
+      output: 1e-05
+---
+id: cohere:command-r
+name: 'Cohere: Command R'
+creator: cohere
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 4000
+description: |-
+  Command R is Cohere's model for multilingual retrieval-augmented generation (RAG) and tool use. It excels at math, code and reasoning tasks.
+
+  Read the launch post [here](https://docs.cohere.com/changelog/command-gets-refreshed).
+
+  Use of this model is subject to Cohere's [Usage Policy](https://docs.cohere.com/docs/usage-policy) and [SaaS Agreement](https://cohere.com/saas-agreement).
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+versions:
+  - id: cohere:command-r-08-2024
+    date: "2024-08"
+    status: active
+---
+id: cohere:command-r-plus
+name: 'Cohere: Command R+'
+creator: cohere
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 4000
+description: |-
+  Command R+ is Cohere's larger model with roughly 50% higher throughput and 25% lower latencies compared to previous versions, while keeping the hardware footprint the same.
+
+  Read the launch post [here](https://docs.cohere.com/changelog/command-gets-refreshed).
+
+  Use of this model is subject to Cohere's [Usage Policy](https://docs.cohere.com/docs/usage-policy) and [SaaS Agreement](https://cohere.com/saas-agreement).
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+versions:
+  - id: cohere:command-r-plus-08-2024
+    date: "2024-08"
+    status: active
+---
+id: cohere:command-r7b
+name: 'Cohere: Command R7B'
+creator: cohere
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 4000
+description: |-
+  Command R7B is a small, fast model that excels at RAG, tool use, agents, and similar tasks requiring complex reasoning and multiple steps.
+
+  Use of this model is subject to Cohere's [Usage Policy](https://docs.cohere.com/docs/usage-policy) and [SaaS Agreement](https://cohere.com/saas-agreement).
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+versions:
+  - id: cohere:command-r7b-12-2024
+    date: "2024-12"
+    status: active

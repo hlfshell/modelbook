@@ -1,0 +1,18 @@
+id: nex-agi:deepseek-v3.1-nex-n1:free
+name: 'Nex AGI: DeepSeek V3.1 Nex N1 (free)'
+creator: nex-agi
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 163840
+description: "DeepSeek V3.1 Nex-N1 is the flagship release of the Nex-N1 series — a post-trained model designed to highlight agent autonomy, tool use, and real-world productivity. \n\nNex-N1 demonstrates competitive performance across all evaluation scenarios, showing particularly strong results in practical coding and HTML generation tasks."
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: nex-agi/deepseek-v3.1-nex-n1:free
+    costs:
+      currency: USD
+      input: 0
+      output: 0

@@ -1,0 +1,141 @@
+id: tngtech:deepseek-r1t-chimera
+name: 'TNG: DeepSeek R1T Chimera'
+creator: tngtech
+type: llm
+status: active
+max_input_tokens: 163840
+max_output_tokens: 163840
+description: |-
+  DeepSeek-R1T-Chimera is created by merging DeepSeek-R1 and DeepSeek-V3 (0324), combining the reasoning capabilities of R1 with the token efficiency improvements of V3. It is based on a DeepSeek-MoE Transformer architecture and is optimized for general text generation tasks.
+
+  The model merges pretrained weights from both source models to balance performance across reasoning, efficiency, and instruction-following tasks. It is released under the MIT license and intended for research and commercial use.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: tngtech/deepseek-r1t-chimera
+    costs:
+      currency: USD
+      input: 3e-07
+      output: 1.2e-06
+---
+id: tngtech:deepseek-r1t-chimera:free
+name: 'TNG: DeepSeek R1T Chimera (free)'
+creator: tngtech
+type: llm
+status: active
+max_input_tokens: 163840
+max_output_tokens: 0
+description: |-
+  DeepSeek-R1T-Chimera is created by merging DeepSeek-R1 and DeepSeek-V3 (0324), combining the reasoning capabilities of R1 with the token efficiency improvements of V3. It is based on a DeepSeek-MoE Transformer architecture and is optimized for general text generation tasks.
+
+  The model merges pretrained weights from both source models to balance performance across reasoning, efficiency, and instruction-following tasks. It is released under the MIT license and intended for research and commercial use.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: tngtech/deepseek-r1t-chimera:free
+    costs:
+      currency: USD
+      input: 0
+      output: 0
+---
+id: tngtech:deepseek-r1t2-chimera
+name: 'TNG: DeepSeek R1T2 Chimera'
+creator: tngtech
+type: llm
+status: active
+max_input_tokens: 163840
+max_output_tokens: 163840
+description: DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The tri-parent design yields strong reasoning performance while running roughly 20 % faster than the original R1 and more than 2× faster than R1-0528 under vLLM, giving a favorable cost-to-intelligence trade-off. The checkpoint supports contexts up to 60 k tokens in standard use (tested to ~130 k) and maintains consistent <think> token behaviour, making it suitable for long-context analysis, dialogue and other open-ended generation tasks.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: tngtech/deepseek-r1t2-chimera
+    costs:
+      currency: USD
+      input: 2.5e-07
+      output: 8.5e-07
+---
+id: tngtech:deepseek-r1t2-chimera:free
+name: 'TNG: DeepSeek R1T2 Chimera (free)'
+creator: tngtech
+type: llm
+status: active
+max_input_tokens: 163840
+max_output_tokens: 0
+description: DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The tri-parent design yields strong reasoning performance while running roughly 20 % faster than the original R1 and more than 2× faster than R1-0528 under vLLM, giving a favorable cost-to-intelligence trade-off. The checkpoint supports contexts up to 60 k tokens in standard use (tested to ~130 k) and maintains consistent <think> token behaviour, making it suitable for long-context analysis, dialogue and other open-ended generation tasks.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: tngtech/deepseek-r1t2-chimera:free
+    costs:
+      currency: USD
+      input: 0
+      output: 0
+---
+id: tngtech:tng-r1t-chimera
+name: 'TNG: R1T Chimera'
+creator: tngtech
+type: llm
+status: active
+max_input_tokens: 163840
+max_output_tokens: 65536
+description: |-
+  TNG-R1T-Chimera is an experimental LLM with a faible for creative storytelling and character interaction. It is a derivate of the original TNG/DeepSeek-R1T-Chimera released in April 2025 and is available exclusively via Chutes and OpenRouter.
+
+  Characteristics and improvements include:
+
+  We think that it has a creative and pleasant personality.
+  It has a preliminary EQ-Bench3 value of about 1305.
+  It is quite a bit more intelligent than the original, albeit a slightly slower.
+  It is much more think-token consistent, i.e. reasoning and answer blocks are properly delineated.
+  Tool calling is much improved.
+
+  TNG Tech, the model authors, ask that users follow the careful guidelines that Microsoft has created for their "MAI-DS-R1" DeepSeek-based model. These guidelines are available on Hugging Face (https://huggingface.co/microsoft/MAI-DS-R1).
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: tngtech/tng-r1t-chimera
+    costs:
+      currency: USD
+      input: 2.5e-07
+      output: 8.5e-07
+---
+id: tngtech:tng-r1t-chimera:free
+name: 'TNG: R1T Chimera (free)'
+creator: tngtech
+type: llm
+status: active
+max_input_tokens: 163840
+max_output_tokens: 163840
+description: |-
+  TNG-R1T-Chimera is an experimental LLM with a faible for creative storytelling and character interaction. It is a derivate of the original TNG/DeepSeek-R1T-Chimera released in April 2025 and is available exclusively via Chutes and OpenRouter.
+
+  Characteristics and improvements include:
+
+  We think that it has a creative and pleasant personality.
+  It has a preliminary EQ-Bench3 value of about 1305.
+  It is quite a bit more intelligent than the original, albeit a slightly slower.
+  It is much more think-token consistent, i.e. reasoning and answer blocks are properly delineated.
+  Tool calling is much improved.
+
+  TNG Tech, the model authors, ask that users follow the careful guidelines that Microsoft has created for their "MAI-DS-R1" DeepSeek-based model. These guidelines are available on Hugging Face (https://huggingface.co/microsoft/MAI-DS-R1).
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: tngtech/tng-r1t-chimera:free
+    costs:
+      currency: USD
+      input: 0
+      output: 0

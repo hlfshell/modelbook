@@ -1,0 +1,1336 @@
+id: openai:chatgpt-4o-latest
+name: 'OpenAI: ChatGPT-4o'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: |-
+  OpenAI ChatGPT 4o is continually updated by OpenAI to point to the current version of GPT-4o used by ChatGPT. It therefore differs slightly from the API version of [GPT-4o](/models/openai/gpt-4o) in that it has additional RLHF. It is intended for research and evaluation.
+
+  OpenAI notes that this model is not suited for production use-cases as it may be removed or redirected to another model in the future.
+structured_tool_calls: false
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: chatgpt-4o-latest
+    costs:
+      currency: USD
+      input: 5e-06
+      output: 1.5e-05
+  - costs:
+      currency: USD
+      input: 5e-06
+      output: 1.5e-05
+    provider_id: openrouter
+    provider_model_id: openai/chatgpt-4o-latest
+tags:
+  - vision
+---
+id: openai:codex-mini
+name: 'OpenAI: Codex Mini'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: codex-mini-latest is a fine-tuned version of o4-mini specifically for use in Codex CLI. For direct use in the API, we recommend starting with gpt-4.1.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: codex-mini
+    costs:
+      currency: USD
+      input: 1.5e-06
+      output: 6e-06
+  - costs:
+      currency: USD
+      input: 1.5e-06
+      output: 6e-06
+    provider_id: openrouter
+    provider_model_id: openai/codex-mini
+tags:
+  - vision
+---
+id: openai:gpt-3.5-turbo
+name: GPT-3.5 Turbo
+creator: OpenAI
+type: llm
+status: deprecated
+max_input_tokens: 16385
+max_output_tokens: 4096
+description: Legacy GPT model for cheaper chat and non-chat tasks.
+structured_tool_calls: false
+supports_image_input: false
+providers:
+  - costs:
+      currency: USD
+      input: 5e-07
+      output: 1.5e-06
+    provider_id: openai
+    provider_model_id: gpt-3.5-turbo
+  - costs:
+      currency: USD
+      input: 5e-07
+      output: 1.5e-06
+    provider_id: openrouter
+    provider_model_id: openai/gpt-3.5-turbo
+tags:
+  - chat
+versions:
+  - id: openai:gpt-3.5-turbo-0613
+    date: "2023-06-13"
+    status: active
+---
+id: openai:gpt-3.5-turbo-16k
+name: 'OpenAI: GPT-3.5 Turbo 16k'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 16385
+max_output_tokens: 4096
+description: 'This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up to Sep 2021.'
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-3.5-turbo-16k
+    costs:
+      currency: USD
+      input: 3e-06
+      output: 4e-06
+  - costs:
+      currency: USD
+      input: 3e-06
+      output: 4e-06
+    provider_id: openrouter
+    provider_model_id: openai/gpt-3.5-turbo-16k
+tags: []
+---
+id: openai:gpt-3.5-turbo-instruct
+name: 'OpenAI: GPT-3.5 Turbo Instruct'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 4095
+max_output_tokens: 4096
+description: 'This model is a variant of GPT-3.5 Turbo tuned for instructional prompts and omitting chat-related optimizations. Training data: up to Sep 2021.'
+structured_tool_calls: false
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-3.5-turbo-instruct
+    costs:
+      currency: USD
+      input: 1.5e-06
+      output: 2e-06
+  - costs:
+      currency: USD
+      input: 1.5e-06
+      output: 2e-06
+    provider_id: openrouter
+    provider_model_id: openai/gpt-3.5-turbo-instruct
+tags: []
+---
+id: openai:gpt-4
+name: GPT-4
+creator: OpenAI
+type: llm
+status: deprecated
+max_input_tokens: 8192
+max_output_tokens: 8192
+description: An older high-intelligence GPT model.
+structured_tool_calls: false
+supports_image_input: false
+providers:
+  - costs:
+      currency: USD
+      input: 3e-05
+      output: 6e-05
+    provider_id: openai
+    provider_model_id: gpt-4
+  - costs:
+      currency: USD
+      input: 3e-05
+      output: 6e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4
+tags:
+  - coding
+versions:
+  - id: openai:gpt-4-0314
+    date: "0314"
+    status: active
+---
+id: openai:gpt-4-turbo
+name: GPT-4 Turbo
+creator: OpenAI
+type: llm
+status: deprecated
+max_input_tokens: 128000
+max_output_tokens: 4096
+description: An older high-intelligence GPT model.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 1e-05
+      output: 3e-05
+    provider_id: openai
+    provider_model_id: gpt-4-turbo
+  - costs:
+      currency: USD
+      input: 1e-05
+      output: 3e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4-turbo
+tags:
+  - vision
+versions:
+  - id: openai:gpt-4-1106-preview
+    date: "2023-11-06"
+    status: active
+  - id: openai:gpt-4-turbo-preview
+    status: active
+---
+id: openai:gpt-4.1
+name: GPT-4.1
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 1047576
+max_output_tokens: 32768
+description: Smartest non-reasoning model with very long context.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 2e-06
+      output: 8e-06
+    provider_id: openai
+    provider_model_id: gpt-4.1
+  - costs:
+      currency: USD
+      input: 2e-06
+      output: 8e-06
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4.1
+tags:
+  - vision
+  - coding
+---
+id: openai:gpt-4.1-mini
+name: GPT-4.1 Mini
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 1047576
+max_output_tokens: 32768
+description: Smaller, faster version of GPT-4.1.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 4e-07
+      output: 1.6e-06
+    provider_id: openai
+    provider_model_id: gpt-4.1-mini
+  - costs:
+      currency: USD
+      input: 4e-07
+      output: 1.6e-06
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4.1-mini
+tags:
+  - vision
+  - coding
+---
+id: openai:gpt-4.1-nano
+name: GPT-4.1 Nano
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 1047576
+max_output_tokens: 32768
+description: Fastest, most cost-efficient version of GPT-4.1.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 1e-07
+      output: 4e-07
+    provider_id: openai
+    provider_model_id: gpt-4.1-nano
+  - costs:
+      currency: USD
+      input: 1e-07
+      output: 4e-07
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4.1-nano
+tags:
+  - vision
+  - coding
+---
+id: openai:gpt-4o
+name: GPT-4o
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: Fast, intelligent, flexible GPT model.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 2.5e-06
+      output: 1e-05
+    provider_id: openai
+    provider_model_id: gpt-4o
+  - costs:
+      currency: USD
+      input: 2.5e-06
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4o
+tags:
+  - vision
+versions:
+  - id: openai:gpt-4o-2024-11-20
+    date: "2024-11-20"
+    status: active
+  - id: openai:gpt-4o-2024-08-06
+    date: "2024-08-06"
+    status: active
+  - id: openai:gpt-4o-2024-05-13
+    date: "2024-05-13"
+    status: active
+---
+id: openai:gpt-4o-audio-preview
+name: 'OpenAI: GPT-4o Audio'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: The gpt-4o-audio-preview model adds support for audio inputs as prompts. This enhancement allows the model to detect nuances within audio recordings and add depth to generated user experiences. Audio outputs are currently not supported. Audio tokens are priced at $40 per million input audio tokens.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-4o-audio-preview
+    costs:
+      currency: USD
+      input: 2.5e-06
+      output: 1e-05
+  - costs:
+      currency: USD
+      input: 2.5e-06
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4o-audio-preview
+tags: []
+---
+id: openai:gpt-4o-mini
+name: GPT-4o Mini
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: Fast, affordable small model for focused tasks.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
+    provider_id: openai
+    provider_model_id: gpt-4o-mini
+  - costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4o-mini
+tags:
+  - vision
+versions:
+  - id: openai:gpt-4o-mini-2024-07-18
+    date: "2024-07-18"
+    status: active
+---
+id: openai:gpt-4o-mini-search-preview
+name: 'OpenAI: GPT-4o-mini Search Preview'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: GPT-4o mini Search Preview is a specialized model for web search in Chat Completions. It is trained to understand and execute web search queries.
+structured_tool_calls: false
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-4o-mini-search-preview
+    costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
+  - costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4o-mini-search-preview
+tags: []
+---
+id: openai:gpt-4o-search-preview
+name: 'OpenAI: GPT-4o Search Preview'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: GPT-4o Search Previewis a specialized model for web search in Chat Completions. It is trained to understand and execute web search queries.
+structured_tool_calls: false
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-4o-search-preview
+    costs:
+      currency: USD
+      input: 2.5e-06
+      output: 1e-05
+  - costs:
+      currency: USD
+      input: 2.5e-06
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4o-search-preview
+tags: []
+---
+id: openai:gpt-4o:extended
+name: 'OpenAI: GPT-4o (extended)'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 64000
+description: |-
+  GPT-4o ("o" for "omni") is OpenAI's latest AI model, supporting both text and image inputs with text outputs. It maintains the intelligence level of [GPT-4 Turbo](/models/openai/gpt-4-turbo) while being twice as fast and 50% more cost-effective. GPT-4o also offers improved performance in processing non-English languages and enhanced visual capabilities.
+
+  For benchmarking against other models, it was briefly called ["im-also-a-good-gpt2-chatbot"](https://twitter.com/LiamFedus/status/1790064963966370209)
+
+  #multimodal
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-4o:extended
+    costs:
+      currency: USD
+      input: 6e-06
+      output: 1.8e-05
+  - costs:
+      currency: USD
+      input: 6e-06
+      output: 1.8e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-4o:extended
+tags:
+  - vision
+---
+id: openai:gpt-5
+name: GPT-5
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+    provider_id: openai
+    provider_model_id: gpt-5
+  - costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5
+tags:
+  - reasoning
+  - vision
+  - coding
+  - agentic
+---
+id: openai:gpt-5-chat
+name: 'OpenAI: GPT-5 Chat'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: GPT-5 Chat is designed for advanced, natural, multimodal, and context-aware conversations for enterprise applications.
+structured_tool_calls: false
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5-chat
+    costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+  - costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5-chat
+tags:
+  - vision
+versions:
+  - id: openai:gpt-5-chat-latest
+    status: active
+---
+id: openai:gpt-5-codex
+name: 'OpenAI: GPT-5 Codex'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: |-
+  GPT-5-Codex is a specialized version of GPT-5 optimized for software engineering and coding workflows. It is designed for both interactive development sessions and long, independent execution of complex engineering tasks. The model supports building projects from scratch, feature development, debugging, large-scale refactoring, and code review. Compared to GPT-5, Codex is more steerable, adheres closely to developer instructions, and produces cleaner, higher-quality code outputs. Reasoning effort can be adjusted with the `reasoning.effort` parameter. Read the [docs here](https://openrouter.ai/docs/use-cases/reasoning-tokens#reasoning-effort-level)
+
+  Codex integrates into developer environments including the CLI, IDE extensions, GitHub, and cloud tasks. It adapts reasoning effort dynamically—providing fast responses for small tasks while sustaining extended multi-hour runs for large projects. The model is trained to perform structured code reviews, catching critical flaws by reasoning over dependencies and validating behavior against tests. It also supports multimodal inputs such as images or screenshots for UI development and integrates tool use for search, dependency installation, and environment setup. Codex is intended specifically for agentic coding applications.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5-codex
+    costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+  - costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5-codex
+tags:
+  - vision
+---
+id: openai:gpt-5-image
+name: 'OpenAI: GPT-5 Image'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: '[GPT-5](https://openrouter.ai/openai/gpt-5) Image combines OpenAI''s GPT-5 model with state-of-the-art image generation capabilities. It offers major improvements in reasoning, code quality, and user experience while incorporating GPT Image 1''s superior instruction following, text rendering, and detailed image editing.'
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5-image
+    costs:
+      currency: USD
+      input: 1e-05
+      output: 1e-05
+  - costs:
+      currency: USD
+      input: 1e-05
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5-image
+tags:
+  - vision
+---
+id: openai:gpt-5-image-mini
+name: 'OpenAI: GPT-5 Image Mini'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai/gpt-5-mini), with GPT Image 1 Mini for efficient image generation. This natively multimodal model features superior instruction following, text rendering, and detailed image editing with reduced latency and cost. It excels at high-quality visual creation while maintaining strong text understanding, making it ideal for applications that require both efficient image generation and text processing at scale.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5-image-mini
+    costs:
+      currency: USD
+      input: 2.5e-06
+      output: 2e-06
+  - costs:
+      currency: USD
+      input: 2.5e-06
+      output: 2e-06
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5-image-mini
+tags:
+  - vision
+---
+id: openai:gpt-5-mini
+name: GPT-5 Mini
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: A faster, cost-efficient version of GPT-5 for well-defined tasks.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 2.5e-07
+      output: 2e-06
+    provider_id: openai
+    provider_model_id: gpt-5-mini
+  - costs:
+      currency: USD
+      input: 2.5e-07
+      output: 2e-06
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5-mini
+tags:
+  - reasoning
+  - vision
+  - coding
+  - agentic
+---
+id: openai:gpt-5-nano
+name: GPT-5 Nano
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: Fastest, most cost-efficient version of GPT-5.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 5e-08
+      output: 4e-07
+    provider_id: openai
+    provider_model_id: gpt-5-nano
+  - costs:
+      currency: USD
+      input: 5e-08
+      output: 4e-07
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5-nano
+tags:
+  - reasoning
+  - vision
+  - coding
+  - agentic
+---
+id: openai:gpt-5-pro
+name: 'OpenAI: GPT-5 Pro'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: GPT-5 Pro is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced prompt understanding, including user-specified intent like "think hard about this." Improvements include reductions in hallucination, sycophancy, and better performance in coding, writing, and health-related tasks.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5-pro
+    costs:
+      currency: USD
+      input: 1.5e-05
+      output: 0.00012
+  - costs:
+      currency: USD
+      input: 1.5e-05
+      output: 0.00012
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5-pro
+tags:
+  - vision
+---
+id: openai:gpt-5.1
+name: GPT-5.1
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: High-end model for coding and agentic tasks with configurable reasoning effort.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+    provider_id: openai
+    provider_model_id: gpt-5.1
+  - costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5.1
+tags:
+  - reasoning
+  - vision
+  - coding
+  - agentic
+---
+id: openai:gpt-5.1-chat
+name: 'OpenAI: GPT-5.1 Chat'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: |
+  GPT-5.1 Chat (AKA Instant is the fast, lightweight member of the 5.1 family, optimized for low-latency chat while retaining strong general intelligence. It uses adaptive reasoning to selectively “think” on harder queries, improving accuracy on math, coding, and multi-step tasks without slowing down typical conversations. The model is warmer and more conversational by default, with better instruction following and more stable short-form reasoning. GPT-5.1 Chat is designed for high-throughput, interactive workloads where responsiveness and consistency matter more than deep deliberation.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5.1-chat
+    costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+  - costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5.1-chat
+tags:
+  - vision
+versions:
+  - id: openai:gpt-5.1-chat-latest
+    status: active
+---
+id: openai:gpt-5.1-codex
+name: 'OpenAI: GPT-5.1-Codex'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: |-
+  GPT-5.1-Codex is a specialized version of GPT-5.1 optimized for software engineering and coding workflows. It is designed for both interactive development sessions and long, independent execution of complex engineering tasks. The model supports building projects from scratch, feature development, debugging, large-scale refactoring, and code review. Compared to GPT-5.1, Codex is more steerable, adheres closely to developer instructions, and produces cleaner, higher-quality code outputs. Reasoning effort can be adjusted with the `reasoning.effort` parameter. Read the [docs here](https://openrouter.ai/docs/use-cases/reasoning-tokens#reasoning-effort-level)
+
+  Codex integrates into developer environments including the CLI, IDE extensions, GitHub, and cloud tasks. It adapts reasoning effort dynamically—providing fast responses for small tasks while sustaining extended multi-hour runs for large projects. The model is trained to perform structured code reviews, catching critical flaws by reasoning over dependencies and validating behavior against tests. It also supports multimodal inputs such as images or screenshots for UI development and integrates tool use for search, dependency installation, and environment setup. Codex is intended specifically for agentic coding applications.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5.1-codex
+    costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+  - costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5.1-codex
+tags:
+  - vision
+---
+id: openai:gpt-5.1-codex-max
+name: 'OpenAI: GPT-5.1-Codex-Max'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: "GPT-5.1-Codex-Max is OpenAI’s latest agentic coding model, designed for long-running, high-context software development tasks. It is based on an updated version of the 5.1 reasoning stack and trained on agentic workflows spanning software engineering, mathematics, and research. \nGPT-5.1-Codex-Max delivers faster performance, improved reasoning, and higher token efficiency across the development lifecycle. "
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5.1-codex-max
+    costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+  - costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5.1-codex-max
+tags:
+  - vision
+---
+id: openai:gpt-5.1-codex-mini
+name: 'OpenAI: GPT-5.1-Codex-Mini'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 100000
+description: GPT-5.1-Codex-Mini is a smaller and faster version of GPT-5.1-Codex
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5.1-codex-mini
+    costs:
+      currency: USD
+      input: 2.5e-07
+      output: 2e-06
+  - costs:
+      currency: USD
+      input: 2.5e-07
+      output: 2e-06
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5.1-codex-mini
+tags:
+  - vision
+---
+id: openai:gpt-5.2
+name: GPT-5.2
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: The best model for coding and agentic tasks across industries.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 1.75e-06
+      output: 1.4e-05
+    provider_id: openai
+    provider_model_id: gpt-5.2
+  - costs:
+      currency: USD
+      input: 1.75e-06
+      output: 1.4e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5.2
+tags:
+  - reasoning
+  - vision
+  - coding
+  - agentic
+---
+id: openai:gpt-5.2-chat
+name: 'OpenAI: GPT-5.2 Chat'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 16384
+description: GPT-5.2 Chat (AKA Instant) is the fast, lightweight member of the 5.2 family, optimized for low-latency chat while retaining strong general intelligence. It uses adaptive reasoning to selectively “think” on harder queries, improving accuracy on math, coding, and multi-step tasks without slowing down typical conversations. The model is warmer and more conversational by default, with better instruction following and more stable short-form reasoning. GPT-5.2 Chat is designed for high-throughput, interactive workloads where responsiveness and consistency matter more than deep deliberation.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5.2-chat
+    costs:
+      currency: USD
+      input: 1.75e-06
+      output: 1.4e-05
+  - costs:
+      currency: USD
+      input: 1.75e-06
+      output: 1.4e-05
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5.2-chat
+tags:
+  - vision
+versions:
+  - id: openai:gpt-5.2-chat-latest
+    status: active
+---
+id: openai:gpt-5.2-pro
+name: 'OpenAI: GPT-5.2 Pro'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 400000
+max_output_tokens: 128000
+description: GPT-5.2 Pro is OpenAI’s most advanced model, offering major improvements in agentic coding and long context performance over GPT-5 Pro. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy in high-stakes use cases. It supports test-time routing features and advanced prompt understanding, including user-specified intent like "think hard about this." Improvements include reductions in hallucination, sycophancy, and better performance in coding, writing, and health-related tasks.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-5.2-pro
+    costs:
+      currency: USD
+      input: 2.1e-05
+      output: 0.000168
+  - costs:
+      currency: USD
+      input: 2.1e-05
+      output: 0.000168
+    provider_id: openrouter
+    provider_model_id: openai/gpt-5.2-pro
+tags:
+  - vision
+---
+id: openai:gpt-oss-120b
+name: 'OpenAI: gpt-oss-120b'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 0
+description: gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized to run on a single H100 GPU with native MXFP4 quantization. The model supports configurable reasoning depth, full chain-of-thought access, and native tool use, including function calling, browsing, and structured output generation.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-oss-120b
+    costs:
+      currency: USD
+      input: 2e-08
+      output: 1e-07
+  - costs:
+      currency: USD
+      input: 2e-08
+      output: 1e-07
+    provider_id: openrouter
+    provider_model_id: openai/gpt-oss-120b
+  - costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
+    provider_id: groq
+    provider_model_id: gpt-oss-120b-128k
+tags: []
+---
+id: openai:gpt-oss-120b:exacto
+name: 'OpenAI: gpt-oss-120b (exacto)'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 0
+description: gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized to run on a single H100 GPU with native MXFP4 quantization. The model supports configurable reasoning depth, full chain-of-thought access, and native tool use, including function calling, browsing, and structured output generation.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-oss-120b:exacto
+    costs:
+      currency: USD
+      input: 3.9e-08
+      output: 1.9e-07
+  - costs:
+      currency: USD
+      input: 3.9e-08
+      output: 1.9e-07
+    provider_id: openrouter
+    provider_model_id: openai/gpt-oss-120b:exacto
+tags: []
+---
+id: openai:gpt-oss-120b:free
+name: 'OpenAI: gpt-oss-120b (free)'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 0
+description: gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized to run on a single H100 GPU with native MXFP4 quantization. The model supports configurable reasoning depth, full chain-of-thought access, and native tool use, including function calling, browsing, and structured output generation.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-oss-120b:free
+    costs:
+      currency: USD
+      input: 0
+      output: 0
+  - costs:
+      currency: USD
+      input: 0
+      output: 0
+    provider_id: openrouter
+    provider_model_id: openai/gpt-oss-120b:free
+tags: []
+---
+id: openai:gpt-oss-20b
+name: 'OpenAI: gpt-oss-20b'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 0
+description: gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for lower-latency inference and deployability on consumer or single-GPU hardware. The model is trained in OpenAI’s Harmony response format and supports reasoning level configuration, fine-tuning, and agentic capabilities including function calling, tool use, and structured outputs.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-oss-20b
+    costs:
+      currency: USD
+      input: 1.6e-08
+      output: 6e-08
+  - costs:
+      currency: USD
+      input: 1.6e-08
+      output: 6e-08
+    provider_id: openrouter
+    provider_model_id: openai/gpt-oss-20b
+  - costs:
+      currency: USD
+      input: 7.5e-08
+      output: 3e-07
+    provider_id: groq
+    provider_model_id: gpt-oss-20b-128k
+tags: []
+---
+id: openai:gpt-oss-20b:free
+name: 'OpenAI: gpt-oss-20b (free)'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 131072
+description: gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for lower-latency inference and deployability on consumer or single-GPU hardware. The model is trained in OpenAI’s Harmony response format and supports reasoning level configuration, fine-tuning, and agentic capabilities including function calling, tool use, and structured outputs.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-oss-20b:free
+    costs:
+      currency: USD
+      input: 0
+      output: 0
+  - costs:
+      currency: USD
+      input: 0
+      output: 0
+    provider_id: openrouter
+    provider_model_id: openai/gpt-oss-20b:free
+tags: []
+---
+id: openai:gpt-oss-safeguard-20b
+name: 'OpenAI: gpt-oss-safeguard-20b'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 65536
+description: |-
+  gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust & safety labeling.
+
+  Learn more about this model in OpenAI's gpt-oss-safeguard [user guide](https://cookbook.openai.com/articles/gpt-oss-safeguard-guide).
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: gpt-oss-safeguard-20b
+    costs:
+      currency: USD
+      input: 7.5e-08
+      output: 3e-07
+  - costs:
+      currency: USD
+      input: 7.5e-08
+      output: 3e-07
+    provider_id: openrouter
+    provider_model_id: openai/gpt-oss-safeguard-20b
+  - costs:
+      currency: USD
+      input: 7.5e-08
+      output: 3e-07
+    provider_id: groq
+    provider_model_id: gpt-oss-safeguard-20b
+tags: []
+---
+id: openai:o1
+name: o1
+creator: OpenAI
+type: llm
+status: eol
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: Previous full o-series reasoning model.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 1.5e-05
+      output: 6e-05
+    provider_id: openai
+    provider_model_id: o1
+  - costs:
+      currency: USD
+      input: 1.5e-05
+      output: 6e-05
+    provider_id: openrouter
+    provider_model_id: openai/o1
+tags:
+  - reasoning
+---
+id: openai:o1-pro
+name: 'OpenAI: o1-pro'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: The o1 series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o1-pro model uses more compute to think harder and provide consistently better answers.
+structured_tool_calls: false
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: o1-pro
+    costs:
+      currency: USD
+      input: 0.00015
+      output: 0.0006
+  - costs:
+      currency: USD
+      input: 0.00015
+      output: 0.0006
+    provider_id: openrouter
+    provider_model_id: openai/o1-pro
+tags:
+  - vision
+---
+id: openai:o3
+name: o3
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: Reasoning model for complex tasks.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 2e-06
+      output: 8e-06
+    provider_id: openai
+    provider_model_id: o3
+  - costs:
+      currency: USD
+      input: 2e-06
+      output: 8e-06
+    provider_id: openrouter
+    provider_model_id: openai/o3
+tags:
+  - reasoning
+  - coding
+---
+id: openai:o3-deep-research
+name: 'OpenAI: o3 Deep Research'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: |-
+  o3-deep-research is OpenAI's advanced model for deep research, designed to tackle complex, multi-step research tasks.
+
+  Note: This model always uses the 'web_search' tool which adds additional cost.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: o3-deep-research
+    costs:
+      currency: USD
+      input: 1e-05
+      output: 4e-05
+  - costs:
+      currency: USD
+      input: 1e-05
+      output: 4e-05
+    provider_id: openrouter
+    provider_model_id: openai/o3-deep-research
+tags:
+  - vision
+---
+id: openai:o3-mini
+name: o3 Mini
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: A small model alternative to o3.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 1.1e-06
+      output: 4.4e-06
+    provider_id: openai
+    provider_model_id: o3-mini
+  - costs:
+      currency: USD
+      input: 1.1e-06
+      output: 4.4e-06
+    provider_id: openrouter
+    provider_model_id: openai/o3-mini
+tags:
+  - reasoning
+---
+id: openai:o3-mini-high
+name: 'OpenAI: o3 Mini High'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: "OpenAI o3-mini-high is the same model as [o3-mini](/openai/o3-mini) with reasoning_effort set to high. \n\no3-mini is a cost-efficient language model optimized for STEM reasoning tasks, particularly excelling in science, mathematics, and coding. The model features three adjustable reasoning effort levels and supports key developer capabilities including function calling, structured outputs, and streaming, though it does not include vision processing capabilities.\n\nThe model demonstrates significant improvements over its predecessor, with expert testers preferring its responses 56% of the time and noting a 39% reduction in major errors on complex questions. With medium reasoning effort settings, o3-mini matches the performance of the larger o1 model on challenging reasoning evaluations like AIME and GPQA, while maintaining lower latency and cost."
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: openai
+    provider_model_id: o3-mini-high
+    costs:
+      currency: USD
+      input: 1.1e-06
+      output: 4.4e-06
+  - costs:
+      currency: USD
+      input: 1.1e-06
+      output: 4.4e-06
+    provider_id: openrouter
+    provider_model_id: openai/o3-mini-high
+tags: []
+---
+id: openai:o3-pro
+name: 'OpenAI: o3 Pro'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: |-
+  The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently better answers.
+
+  Note that BYOK is required for this model. Set up here: https://openrouter.ai/settings/integrations
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: o3-pro
+    costs:
+      currency: USD
+      input: 2e-05
+      output: 8e-05
+  - costs:
+      currency: USD
+      input: 2e-05
+      output: 8e-05
+    provider_id: openrouter
+    provider_model_id: openai/o3-pro
+tags:
+  - vision
+---
+id: openai:o4-mini
+name: o4 Mini
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: Fast, cost-efficient reasoning model.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - costs:
+      currency: USD
+      input: 1.1e-06
+      output: 4.4e-06
+    provider_id: openai
+    provider_model_id: o4-mini
+  - costs:
+      currency: USD
+      input: 1.1e-06
+      output: 4.4e-06
+    provider_id: openrouter
+    provider_model_id: openai/o4-mini
+tags:
+  - reasoning
+---
+id: openai:o4-mini-deep-research
+name: 'OpenAI: o4 Mini Deep Research'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: |-
+  o4-mini-deep-research is OpenAI's faster, more affordable deep research model—ideal for tackling complex, multi-step research tasks.
+
+  Note: This model always uses the 'web_search' tool which adds additional cost.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: o4-mini-deep-research
+    costs:
+      currency: USD
+      input: 2e-06
+      output: 8e-06
+  - costs:
+      currency: USD
+      input: 2e-06
+      output: 8e-06
+    provider_id: openrouter
+    provider_model_id: openai/o4-mini-deep-research
+tags:
+  - vision
+---
+id: openai:o4-mini-high
+name: 'OpenAI: o4 Mini High'
+creator: OpenAI
+type: llm
+status: active
+max_input_tokens: 200000
+max_output_tokens: 100000
+description: "OpenAI o4-mini-high is the same model as [o4-mini](/openai/o4-mini) with reasoning_effort set to high. \n\nOpenAI o4-mini is a compact reasoning model in the o-series, optimized for fast, cost-efficient performance while retaining strong multimodal and agentic capabilities. It supports tool use and demonstrates competitive reasoning and coding performance across benchmarks like AIME (99.5% with Python) and SWE-bench, outperforming its predecessor o3-mini and even approaching o3 in some domains.\n\nDespite its smaller size, o4-mini exhibits high accuracy in STEM tasks, visual problem solving (e.g., MathVista, MMMU), and code editing. It is especially well-suited for high-throughput scenarios where latency or cost is critical. Thanks to its efficient architecture and refined reinforcement learning training, o4-mini can chain tools, generate structured outputs, and solve multi-step tasks with minimal delay—often in under a minute."
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: openai
+    provider_model_id: o4-mini-high
+    costs:
+      currency: USD
+      input: 1.1e-06
+      output: 4.4e-06
+  - costs:
+      currency: USD
+      input: 1.1e-06
+      output: 4.4e-06
+    provider_id: openrouter
+    provider_model_id: openai/o4-mini-high
+tags:
+  - vision

@@ -1,0 +1,19 @@
+id: stepfun-ai:step3
+name: 'StepFun: Step3'
+creator: stepfun-ai
+type: llm
+status: active
+max_input_tokens: 65536
+max_output_tokens: 65536
+description: Step3 is a cutting-edge multimodal reasoning model—built on a Mixture-of-Experts architecture with 321B total parameters and 38B active. It is designed end-to-end to minimize decoding costs while delivering top-tier performance in vision–language reasoning. Through the co-design of Multi-Matrix Factorization Attention (MFA) and Attention-FFN Disaggregation (AFD), Step3 maintains exceptional efficiency across both flagship and low-end accelerators.
+structured_tool_calls: true
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: stepfun-ai/step3
+    costs:
+      currency: USD
+      input: 5.7e-07
+      output: 1.42e-06

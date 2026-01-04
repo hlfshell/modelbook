@@ -1,0 +1,94 @@
+id: allenai:olmo-2-0325-32b-instruct
+name: 'AllenAI: Olmo 2 32B Instruct'
+creator: allenai
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 0
+description: OLMo-2 32B Instruct is a supervised instruction-finetuned variant of the OLMo-2 32B March 2025 base model. It excels in complex reasoning and instruction-following tasks across diverse benchmarks such as GSM8K, MATH, IFEval, and general NLP evaluation. Developed by AI2, OLMo-2 32B is part of an open, research-oriented initiative, trained primarily on English-language datasets to advance the understanding and development of open-source language models.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: allenai/olmo-2-0325-32b-instruct
+    costs:
+      currency: USD
+      input: 5e-08
+      output: 2e-07
+---
+id: allenai:olmo-3-32b-think:free
+name: 'AllenAI: Olmo 3 32B Think (free)'
+creator: allenai
+type: llm
+status: active
+max_input_tokens: 65536
+max_output_tokens: 65536
+description: Olmo 3 32B Think is a large-scale, 32-billion-parameter model purpose-built for deep reasoning, complex logic chains and advanced instruction-following scenarios. Its capacity enables strong performance on demanding evaluation tasks and highly nuanced conversational reasoning. Developed by Ai2 under the Apache 2.0 license, Olmo 3 32B Think embodies the Olmo initiative’s commitment to openness, offering full transparency across weights, code and training methodology.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: allenai/olmo-3-32b-think:free
+    costs:
+      currency: USD
+      input: 0
+      output: 0
+---
+id: allenai:olmo-3-7b-instruct
+name: 'AllenAI: Olmo 3 7B Instruct'
+creator: allenai
+type: llm
+status: active
+max_input_tokens: 65536
+max_output_tokens: 65536
+description: Olmo 3 7B Instruct is a supervised instruction-fine-tuned variant of the Olmo 3 7B base model, optimized for instruction-following, question-answering, and natural conversational dialogue. By leveraging high-quality instruction data and an open training pipeline, it delivers strong performance across everyday NLP tasks while remaining accessible and easy to integrate. Developed by Ai2 under the Apache 2.0 license, the model offers a transparent, community-friendly option for instruction-driven applications.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: allenai/olmo-3-7b-instruct
+    costs:
+      currency: USD
+      input: 1e-07
+      output: 2e-07
+---
+id: allenai:olmo-3-7b-think
+name: 'AllenAI: Olmo 3 7B Think'
+creator: allenai
+type: llm
+status: active
+max_input_tokens: 65536
+max_output_tokens: 65536
+description: Olmo 3 7B Think is a research-oriented language model in the Olmo family designed for advanced reasoning and instruction-driven tasks. It excels at multi-step problem solving, logical inference, and maintaining coherent conversational context. Developed by Ai2 under the Apache 2.0 license, Olmo 3 7B Think supports transparent, fully open experimentation and provides a lightweight yet capable foundation for academic research and practical NLP workflows.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: allenai/olmo-3-7b-think
+    costs:
+      currency: USD
+      input: 1.2e-07
+      output: 2e-07
+---
+id: allenai:olmo-3.1-32b-think:free
+name: 'AllenAI: Olmo 3.1 32B Think (free)'
+creator: allenai
+type: llm
+status: active
+max_input_tokens: 65536
+max_output_tokens: 65536
+description: Olmo 3.1 32B Think is a large-scale, 32-billion-parameter model designed for deep reasoning, complex multi-step logic, and advanced instruction following. Building on the Olmo 3 series, version 3.1 delivers refined reasoning behavior and stronger performance across demanding evaluations and nuanced conversational tasks. Developed by Ai2 under the Apache 2.0 license, Olmo 3.1 32B Think continues the Olmo initiative’s commitment to openness, providing full transparency across model weights, code, and training methodology.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: allenai/olmo-3.1-32b-think:free
+    costs:
+      currency: USD
+      input: 0
+      output: 0

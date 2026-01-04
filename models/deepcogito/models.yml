@@ -1,0 +1,77 @@
+id: deepcogito:cogito-v2-preview-llama-109b-moe
+name: Cogito V2 Preview Llama 109B
+creator: deepcogito
+type: llm
+status: active
+max_input_tokens: 32767
+max_output_tokens: 0
+description: An instruction-tuned, hybrid-reasoning Mixture-of-Experts model built on Llama-4-Scout-17B-16E. Cogito v2 can answer directly or engage an extended “thinking” phase, with alignment guided by Iterated Distillation & Amplification (IDA). It targets coding, STEM, instruction following, and general helpfulness, with stronger multilingual, tool-calling, and reasoning performance than size-equivalent baselines. The model supports long-context use (up to 10M tokens) and standard Transformers workflows. Users can control the reasoning behaviour with the `reasoning` `enabled` boolean. [Learn more in our docs](https://openrouter.ai/docs/use-cases/reasoning-tokens#enable-reasoning-with-default-config)
+structured_tool_calls: true
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: deepcogito/cogito-v2-preview-llama-109b-moe
+    costs:
+      currency: USD
+      input: 1.8e-07
+      output: 5.9e-07
+---
+id: deepcogito:cogito-v2-preview-llama-405b
+name: 'Deep Cogito: Cogito V2 Preview Llama 405B'
+creator: deepcogito
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 0
+description: |
+  Cogito v2 405B is a dense hybrid reasoning model that combines direct answering capabilities with advanced self-reflection. It represents a significant step toward frontier intelligence with dense architecture delivering performance competitive with leading closed models. This advanced reasoning system combines policy improvement with massive scale for exceptional capabilities.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: deepcogito/cogito-v2-preview-llama-405b
+    costs:
+      currency: USD
+      input: 3.5e-06
+      output: 3.5e-06
+---
+id: deepcogito:cogito-v2-preview-llama-70b
+name: 'Deep Cogito: Cogito V2 Preview Llama 70B'
+creator: deepcogito
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 0
+description: Cogito v2 70B is a dense hybrid reasoning model that combines direct answering capabilities with advanced self-reflection. Built with iterative policy improvement, it delivers strong performance across reasoning tasks while maintaining efficiency through shorter reasoning chains and improved intuition.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: deepcogito/cogito-v2-preview-llama-70b
+    costs:
+      currency: USD
+      input: 8.8e-07
+      output: 8.8e-07
+---
+id: deepcogito:cogito-v2.1-671b
+name: 'Deep Cogito: Cogito v2.1 671B'
+creator: deepcogito
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 0
+description: Cogito v2.1 671B MoE represents one of the strongest open models globally, matching performance of frontier closed and open models. This model is trained using self play with reinforcement learning to reach state-of-the-art performance on multiple categories (instruction following, coding, longer queries and creative writing). This advanced system demonstrates significant progress toward scalable superintelligence through policy improvement.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: deepcogito/cogito-v2.1-671b
+    costs:
+      currency: USD
+      input: 1.25e-06
+      output: 1.25e-06

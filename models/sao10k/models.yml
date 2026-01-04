@@ -1,0 +1,106 @@
+id: sao10k:l3-euryale-70b
+name: 'Sao10k: Llama 3 Euryale 70B v2.1'
+creator: sao10k
+type: llm
+status: active
+max_input_tokens: 8192
+max_output_tokens: 8192
+description: |-
+  Euryale 70B v2.1 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k).
+
+  - Better prompt adherence.
+  - Better anatomy / spatial awareness.
+  - Adapts much better to unique and custom formatting / reply formats.
+  - Very creative, lots of unique swipes.
+  - Is not restrictive during roleplays.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: sao10k/l3-euryale-70b
+    costs:
+      currency: USD
+      input: 1.48e-06
+      output: 1.48e-06
+---
+id: sao10k:l3-lunaris-8b
+name: 'Sao10K: Llama 3 8B Lunaris'
+creator: sao10k
+type: llm
+status: active
+max_input_tokens: 8192
+max_output_tokens: 0
+description: |-
+  Lunaris 8B is a versatile generalist and roleplaying model based on Llama 3. It's a strategic merge of multiple models, designed to balance creativity with improved logic and general knowledge.
+
+  Created by [Sao10k](https://huggingface.co/Sao10k), this model aims to offer an improved experience over Stheno v3.2, with enhanced creativity and logical reasoning.
+
+  For best results, use with Llama 3 Instruct context template, temperature 1.4, and min_p 0.1.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: sao10k/l3-lunaris-8b
+    costs:
+      currency: USD
+      input: 4e-08
+      output: 5e-08
+---
+id: sao10k:l3.1-70b-hanami-x1
+name: 'Sao10K: Llama 3.1 70B Hanami x1'
+creator: sao10k
+type: llm
+status: active
+max_input_tokens: 16000
+max_output_tokens: 0
+description: This is [Sao10K](/sao10k)'s experiment over [Euryale v2.2](/sao10k/l3.1-euryale-70b).
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: sao10k/l3.1-70b-hanami-x1
+    costs:
+      currency: USD
+      input: 3e-06
+      output: 3e-06
+---
+id: sao10k:l3.1-euryale-70b
+name: 'Sao10K: Llama 3.1 Euryale 70B v2.2'
+creator: sao10k
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 0
+description: Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.1](/models/sao10k/l3-euryale-70b).
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: sao10k/l3.1-euryale-70b
+    costs:
+      currency: USD
+      input: 6.5e-07
+      output: 7.5e-07
+---
+id: sao10k:l3.3-euryale-70b
+name: 'Sao10K: Llama 3.3 Euryale 70B'
+creator: sao10k
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 16384
+description: Euryale L3.3 70B is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.2](/models/sao10k/l3-euryale-70b).
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: sao10k/l3.3-euryale-70b
+    costs:
+      currency: USD
+      input: 6.5e-07
+      output: 7.5e-07

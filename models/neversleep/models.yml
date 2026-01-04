@@ -1,0 +1,43 @@
+id: neversleep:llama-3.1-lumimaid-8b
+name: 'NeverSleep: Lumimaid v0.2 8B'
+creator: neversleep
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 0
+description: |-
+  Lumimaid v0.2 8B is a finetune of [Llama 3.1 8B](/models/meta-llama/llama-3.1-8b-instruct) with a "HUGE step up dataset wise" compared to Lumimaid v0.1. Sloppy chats output were purged.
+
+  Usage of this model is subject to [Meta's Acceptable Use Policy](https://llama.meta.com/llama3/use-policy/).
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: neversleep/llama-3.1-lumimaid-8b
+    costs:
+      currency: USD
+      input: 9e-08
+      output: 6e-07
+---
+id: neversleep:noromaid-20b
+name: Noromaid 20B
+creator: neversleep
+type: llm
+status: active
+max_input_tokens: 4096
+max_output_tokens: 0
+description: |-
+  A collab between IkariDev and Undi. This merge is suitable for RP, ERP, and general knowledge.
+
+  #merge #uncensored
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: neversleep/noromaid-20b
+    costs:
+      currency: USD
+      input: 1e-06
+      output: 1.75e-06

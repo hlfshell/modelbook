@@ -1,0 +1,155 @@
+id: microsoft:phi-3-medium-128k-instruct
+name: 'Microsoft: Phi-3 Medium 128K Instruct'
+creator: microsoft
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 0
+description: |-
+  Phi-3 128K Medium is a powerful 14-billion parameter model designed for advanced language understanding, reasoning, and instruction following. Optimized through supervised fine-tuning and preference adjustments, it excels in tasks involving common sense, mathematics, logical reasoning, and code processing.
+
+  At time of release, Phi-3 Medium demonstrated state-of-the-art performance among lightweight models. In the MMLU-Pro eval, the model even comes close to a Llama3 70B level of performance.
+
+  For 4k context length, try [Phi-3 Medium 4K](/models/microsoft/phi-3-medium-4k-instruct).
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: microsoft/phi-3-medium-128k-instruct
+    costs:
+      currency: USD
+      input: 1e-06
+      output: 1e-06
+---
+id: microsoft:phi-3-mini-128k-instruct
+name: 'Microsoft: Phi-3 Mini 128K Instruct'
+creator: microsoft
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 0
+description: |-
+  Phi-3 Mini is a powerful 3.8B parameter model designed for advanced language understanding, reasoning, and instruction following. Optimized through supervised fine-tuning and preference adjustments, it excels in tasks involving common sense, mathematics, logical reasoning, and code processing.
+
+  At time of release, Phi-3 Medium demonstrated state-of-the-art performance among lightweight models. This model is static, trained on an offline dataset with an October 2023 cutoff date.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: microsoft/phi-3-mini-128k-instruct
+    costs:
+      currency: USD
+      input: 1e-07
+      output: 1e-07
+---
+id: microsoft:phi-3.5-mini-128k-instruct
+name: 'Microsoft: Phi-3.5 Mini 128K Instruct'
+creator: microsoft
+type: llm
+status: active
+max_input_tokens: 128000
+max_output_tokens: 0
+description: |-
+  Phi-3.5 models are lightweight, state-of-the-art open models. These models were trained with Phi-3 datasets that include both synthetic data and the filtered, publicly available websites data, with a focus on high quality and reasoning-dense properties. Phi-3.5 Mini uses 3.8B parameters, and is a dense decoder-only transformer model using the same tokenizer as [Phi-3 Mini](/models/microsoft/phi-3-mini-128k-instruct).
+
+  The models underwent a rigorous enhancement process, incorporating both supervised fine-tuning, proximal policy optimization, and direct preference optimization to ensure precise instruction adherence and robust safety measures. When assessed against benchmarks that test common sense, language understanding, math, code, long context and logical reasoning, Phi-3.5 models showcased robust and state-of-the-art performance among models with less than 13 billion parameters.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: microsoft/phi-3.5-mini-128k-instruct
+    costs:
+      currency: USD
+      input: 1e-07
+      output: 1e-07
+---
+id: microsoft:phi-4
+name: 'Microsoft: Phi 4'
+creator: microsoft
+type: llm
+status: active
+max_input_tokens: 16384
+max_output_tokens: 0
+description: "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. \n\nAt 14 billion parameters, it was trained on a mix of high-quality synthetic datasets, data from curated websites, and academic materials. It has undergone careful improvement to follow instructions accurately and maintain strong safety standards. It works best with English language inputs.\n\nFor more information, please see [Phi-4 Technical Report](https://arxiv.org/pdf/2412.08905)\n"
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: microsoft/phi-4
+    costs:
+      currency: USD
+      input: 6e-08
+      output: 1.4e-07
+---
+id: microsoft:phi-4-multimodal-instruct
+name: 'Microsoft: Phi 4 Multimodal Instruct'
+creator: microsoft
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 0
+description: |
+  Phi-4 Multimodal Instruct is a versatile 5.6B parameter foundation model that combines advanced reasoning and instruction-following capabilities across both text and visual inputs, providing accurate text outputs. The unified architecture enables efficient, low-latency inference, suitable for edge and mobile deployments. Phi-4 Multimodal Instruct supports text inputs in multiple languages including Arabic, Chinese, English, French, German, Japanese, Spanish, and more, with visual input optimized primarily for English. It delivers impressive performance on multimodal tasks involving mathematical, scientific, and document reasoning, providing developers and enterprises a powerful yet compact model for sophisticated interactive applications. For more information, see the [Phi-4 Multimodal blog post](https://azure.microsoft.com/en-us/blog/empowering-innovation-the-next-generation-of-the-phi-family/).
+structured_tool_calls: false
+supports_image_input: true
+tags:
+  - vision
+providers:
+  - provider_id: openrouter
+    provider_model_id: microsoft/phi-4-multimodal-instruct
+    costs:
+      currency: USD
+      input: 5e-08
+      output: 1e-07
+---
+id: microsoft:phi-4-reasoning-plus
+name: 'Microsoft: Phi 4 Reasoning Plus'
+creator: microsoft
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 0
+description: |-
+  Phi-4-reasoning-plus is an enhanced 14B parameter model from Microsoft, fine-tuned from Phi-4 with additional reinforcement learning to boost accuracy on math, science, and code reasoning tasks. It uses the same dense decoder-only transformer architecture as Phi-4, but generates longer, more comprehensive outputs structured into a step-by-step reasoning trace and final answer.
+
+  While it offers improved benchmark scores over Phi-4-reasoning across tasks like AIME, OmniMath, and HumanEvalPlus, its responses are typically ~50% longer, resulting in higher latency. Designed for English-only applications, it is well-suited for structured reasoning workflows where output quality takes priority over response speed.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: microsoft/phi-4-reasoning-plus
+    costs:
+      currency: USD
+      input: 7e-08
+      output: 3.5e-07
+---
+id: microsoft:wizardlm-2-8x22b
+name: WizardLM-2 8x22B
+creator: microsoft
+type: llm
+status: active
+max_input_tokens: 65536
+max_output_tokens: 16384
+description: |-
+  WizardLM-2 8x22B is Microsoft AI's most advanced Wizard model. It demonstrates highly competitive performance compared to leading proprietary models, and it consistently outperforms all existing state-of-the-art opensource models.
+
+  It is an instruct finetune of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b).
+
+  To read more about the model release, [click here](https://wizardlm.github.io/WizardLM2/).
+
+  #moe
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: microsoft/wizardlm-2-8x22b
+    costs:
+      currency: USD
+      input: 4.8e-07
+      output: 4.8e-07

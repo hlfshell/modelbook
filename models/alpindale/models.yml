@@ -1,0 +1,25 @@
+id: alpindale:goliath-120b
+name: Goliath 120B
+creator: alpindale
+type: llm
+status: active
+max_input_tokens: 6144
+max_output_tokens: 1024
+description: |-
+  A large LLM created by combining two fine-tuned Llama 70B models into one 120B model. Combines Xwin and Euryale.
+
+  Credits to
+  - [@chargoddard](https://huggingface.co/chargoddard) for developing the framework used to merge the model - [mergekit](https://github.com/cg123/mergekit).
+  - [@Undi95](https://huggingface.co/Undi95) for helping with the merge ratios.
+
+  #merge
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: alpindale/goliath-120b
+    costs:
+      currency: USD
+      input: 6e-06
+      output: 8e-06

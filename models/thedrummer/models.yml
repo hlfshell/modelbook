@@ -1,0 +1,87 @@
+id: thedrummer:cydonia-24b
+name: 'TheDrummer: Cydonia 24B'
+creator: thedrummer
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 131072
+description: Uncensored and creative writing model based on Mistral Small 3.2 24B with good recall, prompt adherence, and intelligence.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+versions:
+  - id: thedrummer:cydonia-24b-v4.1
+    status: active
+providers:
+  - provider_id: openrouter
+    provider_model_id: thedrummer/cydonia-24b-v4.1
+    costs:
+      currency: USD
+      input: 3e-07
+      output: 5e-07
+---
+id: thedrummer:rocinante-12b
+name: 'TheDrummer: Rocinante 12B'
+creator: thedrummer
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 0
+description: |-
+  Rocinante 12B is designed for engaging storytelling and rich prose.
+
+  Early testers have reported:
+  - Expanded vocabulary with unique and expressive word choices
+  - Enhanced creativity for vivid narratives
+  - Adventure-filled and captivating stories
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: thedrummer/rocinante-12b
+    costs:
+      currency: USD
+      input: 1.7e-07
+      output: 4.3e-07
+---
+id: thedrummer:skyfall-36b
+name: 'TheDrummer: Skyfall 36B'
+creator: thedrummer
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 32768
+description: Skyfall 36B is an enhanced iteration of Mistral Small 2501, specifically fine-tuned for improved creativity, nuanced writing, role-playing, and coherent storytelling.
+structured_tool_calls: false
+supports_image_input: false
+tags: []
+versions:
+  - id: thedrummer:skyfall-36b-v2
+    status: active
+providers:
+  - provider_id: openrouter
+    provider_model_id: thedrummer/skyfall-36b-v2
+    costs:
+      currency: USD
+      input: 5.5e-07
+      output: 8e-07
+---
+id: thedrummer:unslopnemo-12b
+name: 'TheDrummer: UnslopNemo 12B'
+creator: thedrummer
+type: llm
+status: active
+max_input_tokens: 32768
+max_output_tokens: 0
+description: UnslopNemo v4.1 is the latest addition from the creator of Rocinante, designed for adventure writing and role-play scenarios.
+structured_tool_calls: true
+supports_image_input: false
+tags: []
+providers:
+  - provider_id: openrouter
+    provider_model_id: thedrummer/unslopnemo-12b
+    costs:
+      currency: USD
+      input: 4e-07
+      output: 4e-07
