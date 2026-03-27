@@ -1,0 +1,6 @@
+id: fireworks
+name: "Fireworks AI"
+api_url: "https://api.fireworks.ai/inference/v1"
+api_style: openai
+pricing_url: "https://fireworks.ai/pricing"
+

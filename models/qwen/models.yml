@@ -363,6 +363,12 @@ providers:
       output: 5.4e-07
     provider_id: openrouter
     provider_model_id: qwen/qwen3-235b-a22b
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/qwen3-235b-a22b"
+    costs:
+      currency: USD
+      input: 2.2e-07
+      output: 8.8e-07
 tags: []
 versions:
   - id: qwen:qwen3-235b-a22b-2507
@@ -411,6 +417,12 @@ providers:
       output: 2.2e-07
     provider_id: openrouter
     provider_model_id: qwen/qwen3-30b-a3b
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/qwen3-30b-a3b"
+    costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
 tags: []
 ---
 id: qwen:qwen3-30b-a3b-instruct-2507
@@ -556,6 +568,12 @@ providers:
       output: 2.7e-07
     provider_id: openrouter
     provider_model_id: qwen/qwen3-coder-30b-a3b-instruct
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/qwen3-coder-30b-a3b-instruct"
+    costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
 tags: []
 ---
 id: qwen:qwen3-coder-flash
@@ -766,6 +784,12 @@ providers:
       output: 6e-07
     provider_id: openrouter
     provider_model_id: qwen/qwen3-vl-30b-a3b-instruct
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/qwen3-vl-30b-a3b-instruct"
+    costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
 tags:
   - vision
 ---
@@ -786,6 +810,12 @@ providers:
       output: 1e-06
     provider_id: openrouter
     provider_model_id: qwen/qwen3-vl-30b-a3b-thinking
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/qwen3-vl-30b-a3b-thinking"
+    costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
 tags:
   - vision
 ---

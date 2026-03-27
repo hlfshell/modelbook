@@ -1,0 +1,269 @@
+```yaml
+# providers/fireworks.yml
+id: fireworks
+name: "Fireworks AI"
+api_url: "https://api.fireworks.ai/inference/v1"
+api_style: openai
+supports_openai_format: true
+pricing_url: "https://fireworks.ai/pricing"
+```
+
+```yaml
+# models/fireworks-llms.yml
+---
+id: fireworks:deepseek-v3.1
+name: "DeepSeek V3.1"
+creator: DeepSeek
+type: llm
+status: active
+max_input_tokens: 163840
+max_output_tokens: 0
+description: |-
+  DeepSeek V3.1 is a post-trained variant of DeepSeek V3.1-Base with long-context extensions.
+  Fireworks supports serverless usage (pay-per-token) and function calling.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/deepseek-v3p1"
+    costs:
+      currency: USD
+      input: 5.6e-07
+      output: 1.68e-06
+tags:
+  - reasoning
+  - coding
+versions:
+  - id: fireworks:deepseek-v3.1-20250821
+    date: "2025-08-21"
+    status: active
+---
+id: fireworks:deepseek-r1-0528
+name: "DeepSeek R1 05/28"
+creator: DeepSeek
+type: llm
+status: active
+max_input_tokens: 163840
+max_output_tokens: 64000
+description: |-
+  05/28 updated checkpoint of DeepSeek R1 with improved complex reasoning, reduced hallucination,
+  and enhanced function calling. Fireworks supports serverless pricing for this model.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/deepseek-r1-0528"
+    costs:
+      currency: USD
+      input: 1.35e-06
+      output: 5.4e-06
+tags:
+  - reasoning
+  - coding
+versions:
+  - id: fireworks:deepseek-r1-0528-20250528
+    date: "2025-05-28"
+    status: active
+---
+id: fireworks:glm-4.6
+name: "GLM-4.6"
+creator: "Z.ai"
+type: llm
+status: active
+max_input_tokens: 202752
+max_output_tokens: 0
+description: |-
+  GLM-4.6 is a Zhipu AI (Z.ai) model with improvements across coding, long-context, reasoning,
+  search, writing, and agentic applications. Fireworks supports function calling and serverless pricing.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/glm-4p6"
+    costs:
+      currency: USD
+      input: 5.5e-07
+      output: 2.19e-06
+tags:
+  - coding
+  - reasoning
+versions:
+  - id: fireworks:glm-4.6-20251001
+    date: "2025-10-01"
+    status: active
+---
+id: fireworks:glm-4.7
+name: "GLM-4.7"
+creator: "Z.ai"
+type: llm
+status: active
+max_input_tokens: 202752
+max_output_tokens: 0
+description: |-
+  GLM-4.7 is optimized for coding, reasoning, and agentic workflows, and introduces advanced
+  thinking controls on Fireworks. Function calling is supported and serverless pricing is available.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/glm-4p7"
+    costs:
+      currency: USD
+      input: 6e-07
+      output: 2.2e-06
+tags:
+  - coding
+  - reasoning
+versions:
+  - id: fireworks:glm-4.7-20251222
+    date: "2025-12-22"
+    status: active
+---
+id: fireworks:qwen3-235b-a22b
+name: "Qwen3 235B A22B"
+creator: Qwen
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 38912
+description: |-
+  Qwen3 235B A22B is a Mixture-of-Experts model (235B total, 22B active) with dual-mode reasoning.
+  Fireworks supports function calling and serverless pricing for this model.
+structured_tool_calls: true
+supports_image_input: false
+providers:
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/qwen3-235b-a22b"
+    costs:
+      currency: USD
+      input: 2.2e-07
+      output: 8.8e-07
+tags:
+  - reasoning
+  - coding
+versions:
+  - id: fireworks:qwen3-235b-a22b-20250429
+    date: "2025-04-29"
+    status: active
+---
+id: fireworks:qwen3-30b-a3b
+name: "Qwen3 30B-A3B"
+creator: Qwen
+type: llm
+status: active
+max_input_tokens: 131072
+max_output_tokens: 38912
+description: |-
+  Qwen3 30B-A3B is a Mixture-of-Experts model (30.5B total, 3.3B active).
+  Fireworks supports serverless pricing for this model.
+structured_tool_calls: false
+supports_image_input: false
+providers:
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/qwen3-30b-a3b"
+    costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
+tags:
+  - coding
+  - multilingual
+---
+id: fireworks:qwen3-vl-30b-a3b-instruct
+name: "Qwen3 VL 30B A3B Instruct"
+creator: Qwen
+type: llm
+status: active
+max_input_tokens: 262144
+max_output_tokens: 0
+description: |-
+  Qwen3-VL 30B A3B Instruct is a multimodal model with strong visual perception and reasoning.
+  Fireworks supports function calling and image input, with serverless pricing.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/qwen3-vl-30b-a3b-instruct"
+    costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
+tags:
+  - vision
+  - multimodal
+versions:
+  - id: fireworks:qwen3-vl-30b-a3b-instruct-20251008
+    date: "2025-10-08"
+    status: active
+---
+id: fireworks:qwen3-vl-30b-a3b-thinking
+name: "Qwen3 VL 30B A3B Thinking"
+creator: Qwen
+type: llm
+status: active
+max_input_tokens: 262144
+max_output_tokens: 0
+description: |-
+  Qwen3-VL 30B A3B Thinking is a reasoning-enhanced multimodal model in the Qwen3-VL series.
+  Fireworks supports function calling and image input, with serverless pricing.
+structured_tool_calls: true
+supports_image_input: true
+providers:
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/qwen3-vl-30b-a3b-thinking"
+    costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
+tags:
+  - vision
+  - multimodal
+  - reasoning
+versions:
+  - id: fireworks:qwen3-vl-30b-a3b-thinking-20251008
+    date: "2025-10-08"
+    status: active
+---
+id: fireworks:qwen3-coder-30b-a3b-instruct
+name: "Qwen3 Coder 30B A3B Instruct"
+creator: Qwen
+type: llm
+status: active
+max_input_tokens: 262144
+max_output_tokens: 65536
+description: |-
+  Qwen3 Coder 30B A3B Instruct is an instruction-tuned coding MoE model (30.5B total, 3.3B active)
+  built for code reasoning and agentic coding tasks. On Fireworks this model is on-demand (serverless not supported).
+structured_tool_calls: false
+supports_image_input: false
+providers:
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/qwen3-coder-30b-a3b-instruct"
+    costs:
+      currency: USD
+      input: 1.5e-07
+      output: 6e-07
+tags:
+  - coding
+  - on_demand
+versions:
+  - id: fireworks:qwen3-coder-30b-a3b-instruct-20250801
+    date: "2025-08-01"
+    status: active
+```
+
+Notes on source accuracy (so you can decide how strict to be):
+
+* Fireworks’ base URL and model naming format (`accounts/fireworks/models/...`) come from their “Serverless Quickstart”. ([docs.fireworks.ai][1])
+* Per-model context lengths + the per-1M token prices are taken directly from each Fireworks model page (where shown): DeepSeek V3.1 ([Fireworks AI][2]), DeepSeek R1-0528 ([Fireworks AI][3]), GLM-4.6 ([Fireworks AI][4]), GLM-4.7 ([Fireworks AI][5]), Qwen3-235B ([Fireworks AI][6]), Qwen3-30B ([Fireworks AI][7]), Qwen3-VL Instruct/Thinking ([Fireworks AI][8]).
+* For **Qwen3 Coder 30B A3B Instruct**, the page indicates **serverless is not supported**, so token pricing isn’t explicitly stated there ([Fireworks AI][9]); I mirrored Qwen3-30B’s serverless rates as a placeholder so your schema stays consistent. If you’d rather be strict, set those costs to `null` (if your parser allows) or drop the `costs` block for on-demand-only models.
+
+[1]: https://docs.fireworks.ai/getting-started/quickstart?utm_source=chatgpt.com "Serverless Quickstart"
+[2]: https://fireworks.ai/models/fireworks/deepseek-v3p1 "DeepSeek V3.1 API & Playground | Fireworks AI"
+[3]: https://fireworks.ai/models/fireworks/deepseek-r1-0528 "DeepSeek R1-0528 API & Playground | Fireworks AI"
+[4]: https://fireworks.ai/models/fireworks/glm-4p6 "GLM-4.6 API & Playground | Fireworks AI"
+[5]: https://fireworks.ai/models/fireworks/glm-4p7 "GLM-4.7"
+[6]: https://fireworks.ai/models/fireworks/qwen3-235b-a22b "Qwen3-235B-A22B API & Playground | Fireworks AI"
+[7]: https://fireworks.ai/models/fireworks/qwen3-30b-a3b "Qwen3 30B-A3B API & Playground | Fireworks AI"
+[8]: https://fireworks.ai/models/fireworks/qwen3-vl-30b-a3b-instruct "Qwen3 VL 30B A3B Instruct"
+[9]: https://fireworks.ai/models/fireworks/qwen3-coder-30b-a3b-instruct "Qwen3 Coder 30B A3B Instruct API & Playground"

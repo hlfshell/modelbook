@@ -124,6 +124,12 @@ providers:
       currency: USD
       input: 3.5e-07
       output: 1.5e-06
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/glm-4p6"
+    costs:
+      currency: USD
+      input: 5.5e-07
+      output: 2.19e-06
 ---
 id: z-ai:glm-4.6:exacto
 name: 'Z.AI: GLM 4.6 (exacto)'
@@ -189,3 +195,9 @@ providers:
       currency: USD
       input: 4e-07
       output: 1.5e-06
+  - provider_id: fireworks
+    provider_model_id: "accounts/fireworks/models/glm-4p7"
+    costs:
+      currency: USD
+      input: 6e-07
+      output: 2.2e-06
